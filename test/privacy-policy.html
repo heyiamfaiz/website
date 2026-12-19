@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Faiz, Digital Strategist | heyiamfaiz.com</title>
+  <meta name="description" content="Privacy Policy for heyiamfaiz.com, owned and operated by Mohd Faiz — how information is collected, used, secured, and retained." />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+          },
+          colors: {
+            ink: '#0f172a',
+            body: '#334155',
+            muted: '#64748b',
+            line: '#e2e8f0',
+            canvas: '#f8fafc',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* =====================================================================
+       BASE TYPOGRAPHY & ACCESSIBILITY
+    ===================================================================== */
+    html {
+      font-size: 16px;
+      scroll-padding-top: 28px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      background-color: #f8fafc;
+      color: #334155;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* Active Table of Contents Link Highlight */
+    .toc-link {
+      transition: all 0.16s ease;
+    }
+
+    .toc-link.active {
+      color: #0f172a;
+      font-weight: 600;
+      background-color: #f1f5f9;
+      border-left-color: #0f172a;
+    }
+
+    /* Collapsible Mobile Accordion */
+    .mobile-toc-panel {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.28s ease-out;
+    }
+
+    .mobile-toc-panel.open {
+      max-height: 520px;
+      transition: max-height 0.32s ease-in;
+    }
+
+    /* Subtle hover lift for editorial cards */
+    .editorial-card {
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .editorial-card:hover {
+      border-color: #cbd5e1;
+      box-shadow: 0 4px 16px -4px rgba(15, 23, 42, 0.06);
+    }
+
+    /* =====================================================================
+       CLEAN PRINT / SAVE AS PDF STYLES
+    ===================================================================== */
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        font-size: 10.5pt !important;
+        line-height: 1.55 !important;
+      }
+
+      .no-print,
+      #desktop-toc-sidebar,
+      #mobile-toc-wrapper {
+        display: none !important;
+      }
+
+      main {
+        padding: 0 !important;
+        margin: 0 !important;
+        max-width: 100% !important;
+      }
+
+      .print-full-width {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+
+      .policy-section,
+      .editorial-card,
+      .callout-box {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        box-shadow: none !important;
+      }
+
+      .article-shell {
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+      }
+
+      .policy-section {
+        border-bottom: 1px solid #e2e8f0 !important;
+        padding: 14px 0 !important;
+      }
+
+      a {
+        color: #0f172a !important;
+        text-decoration: underline !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col font-sans">
+
+  <!-- =================================================================
+       MAIN CONTAINER (No Top Header / No Sticky Navbar)
+  ================================================================== -->
+  <main class="flex-1 w-full max-w-[1120px] mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 lg:py-16">
+
+    <!-- Page Hero Block -->
+    <header class="max-w-3xl mb-8 sm:mb-10">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-200 text-xs font-medium text-slate-600 shadow-xs">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+          heyiamfaiz.com &bull; Legal
+        </span>
+      </div>
+
+      <h1 class="text-3xl sm:text-4xl lg:text-[2.65rem] font-bold text-slate-900 tracking-tight leading-tight mb-4">
+        Privacy Policy 🔐
+      </h1>
+
+      <p class="text-base sm:text-[1.0625rem] text-slate-600 leading-relaxed mb-3">
+        Your privacy matters to me. This policy explains what information I collect, how I use it, and how I handle client business data when you visit my website or use my services.
+      </p>
+
+      <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+        Please also read my <a href="https://heyiamfaiz.com/terms-and-conditions.html" class="font-medium text-slate-900 underline decoration-slate-300 underline-offset-4 hover:decoration-slate-900 transition-colors">Terms &amp; Conditions</a> and <a href="https://heyiamfaiz.com/refund-policy.html" class="font-medium text-slate-900 underline decoration-slate-300 underline-offset-4 hover:decoration-slate-900 transition-colors">Refund Policy</a>.
+      </p>
+    </header>
+
+    <!-- Mobile/Tablet Collapsible "Jump to section" Menu (< 1024px) -->
+    <div id="mobile-toc-wrapper" class="no-print lg:hidden mb-6 bg-white border border-slate-200 rounded-xl overflow-hidden shadow-xs">
+      <button
+        id="mobile-toc-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobile-toc-panel"
+        class="w-full px-4 py-3.5 flex items-center justify-between text-left text-sm font-semibold text-slate-900 hover:bg-slate-50 transition-colors cursor-pointer"
+      >
+        <span class="flex items-center gap-2.5">
+          <svg class="w-4 h-4 text-slate-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="8" x2="21" y1="6" y2="6"></line>
+            <line x1="8" x2="21" y1="12" y2="12"></line>
+            <line x1="8" x2="21" y1="18" y2="18"></line>
+            <line x1="3" x2="3.01" y1="6" y2="6"></line>
+            <line x1="3" x2="3.01" y1="12" y2="12"></line>
+            <line x1="3" x2="3.01" y1="18" y2="18"></line>
+          </svg>
+          Jump to section
+        </span>
+        <svg id="mobile-toc-chevron" class="w-4 h-4 text-slate-500 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m6 9 6 6 6-6"></path>
+        </svg>
+      </button>
+
+      <div id="mobile-toc-panel" class="mobile-toc-panel border-t border-slate-100 bg-slate-50/70">
+        <nav aria-label="Mobile Table of Contents" class="p-2 flex flex-col gap-0.5 text-sm">
+          <a href="#who-i-am" class="mobile-toc-link px-3 py-2.5 rounded-lg text-slate-700 hover:bg-white hover:text-slate-900 transition-colors">1. Who I Am</a>
+          <a href="#information-i-collect" class="mobile-toc-link px-3 py-2.5 rounded-lg text-slate-700 hover:bg-white hover:text-slate-900 transition-colors">2. Information I Collect</a>
+          <a href="#how-i-use" class="mobile-toc-link px-3 py-2.5 rounded-lg text-slate-700 hover:bg-white hover:text-slate-900 transition-colors">3. How I Use Your Information</a>
+          <a href="#store-data" class="mobile-toc-link px-3 py-2.5 rounded-lg text-slate-700 hover:bg-white hover:text-slate-900 transition-colors">4. Your Store's Customers &amp; Business Data</a>
+          <a href="#third-party-tools" class="mobile-toc-link px-3 py-2.5 rounded-lg text-slate-700 hover:bg-white hover:text-slate-900 transition-colors">5. Third-Party Tools &amp; Payments</a>
+          <a href="#rights-retention" class="mobile-toc-link px-3 py-2.5 rounded-lg text-slate-700 hover:bg-white hover:text-slate-900 transition-colors">6. Your Privacy Rights &amp; Data Retention</a>
+          <a href="#data-security" class="mobile-toc-link px-3 py-2.5 rounded-lg text-slate-700 hover:bg-white hover:text-slate-900 transition-colors">7. Data Security</a>
+          <a href="#updates-contact" class="mobile-toc-link px-3 py-2.5 rounded-lg text-slate-700 hover:bg-white hover:text-slate-900 transition-colors">8. Updates, Grievances &amp; Contact</a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Two-Column Responsive Layout -->
+    <div class="grid grid-cols-1 lg:grid-cols-[260px_minmax(0,1fr)] gap-8 lg:gap-10 items-start print-full-width">
+
+      <!-- Left Sticky Sidebar TOC (Desktop >= 1024px) -->
+      <aside id="desktop-toc-sidebar" class="no-print hidden lg:block sticky top-8">
+        <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-xs">
+          <p class="text-[0.7rem] font-semibold uppercase tracking-wider text-slate-400 px-3 mb-2.5">
+            On this page
+          </p>
+          <nav aria-label="Table of Contents" class="flex flex-col gap-0.5 text-[0.84rem]">
+            <a href="#who-i-am" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">1. Who I Am</a>
+            <a href="#information-i-collect" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">2. Information I Collect</a>
+            <a href="#how-i-use" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">3. How I Use Your Information</a>
+            <a href="#store-data" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">4. Store Customers &amp; Data</a>
+            <a href="#third-party-tools" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">5. Third-Party Tools &amp; Payments</a>
+            <a href="#rights-retention" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">6. Privacy Rights &amp; Retention</a>
+            <a href="#data-security" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">7. Data Security</a>
+            <a href="#updates-contact" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">8. Updates &amp; Contact</a>
+          </nav>
+        </div>
+      </aside>
+
+      <!-- Right Main Reading Column -->
+      <article class="article-shell bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 lg:p-10 shadow-xs divide-y divide-slate-200/80">
+
+        <!-- 1. Who I Am -->
+        <section id="who-i-am" class="policy-section pb-8">
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight mb-4">1. Who I Am</h2>
+          <div class="space-y-4 text-slate-700 leading-relaxed">
+            <p>This website, heyiamfaiz.com, and the services described here are owned and operated by Mohd Faiz (operating as Faiz, Digital Strategist), an independent sole proprietor based in India.</p>
+            <p>This policy is intended to explain my data-handling practices in line with applicable Indian privacy and data protection laws, including the Information Technology Act, 2000, and the Digital Personal Data Protection Act, 2023, to the extent applicable.</p>
+          </div>
+        </section>
+
+        <!-- 2. Information I Collect -->
+        <section id="information-i-collect" class="policy-section py-8">
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight mb-5">2. Information I Collect</h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <!-- Card 1 -->
+            <div class="editorial-card rounded-xl border border-slate-200 bg-slate-50/60 p-5 flex flex-col gap-2.5">
+              <h3 class="text-base font-semibold text-slate-900">Website visitors and enquiries</h3>
+              <p class="text-sm sm:text-[0.94rem] text-slate-700 leading-relaxed">
+                When you visit my website, contact me, or enquire about my services, I may collect information you provide, including your name, email address, phone or WhatsApp number, brand name, and billing or GST details where required.
+              </p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="editorial-card rounded-xl border border-slate-200 bg-slate-50/60 p-5 flex flex-col gap-2.5">
+              <h3 class="text-base font-semibold text-slate-900">Technical and analytics information</h3>
+              <p class="text-sm sm:text-[0.94rem] text-slate-700 leading-relaxed">
+                Depending on the tools enabled on my website, technical information may include your IP address, browser type, device information, pages visited, and website interactions. Cookies, analytics tools, or advertising technologies, such as Google Analytics and Meta Pixel, may be used to understand website performance and measure marketing results where applicable.
+              </p>
+            </div>
+
+            <!-- Card 3 (Spans full width on tablet/desktop for balanced breathing room) -->
+            <div class="editorial-card md:col-span-2 rounded-xl border border-slate-200 bg-slate-50/60 p-5 flex flex-col gap-2.5">
+              <h3 class="text-base font-semibold text-slate-900">Client store and audit information</h3>
+              <p class="text-sm sm:text-[0.94rem] text-slate-700 leading-relaxed">
+                If you hire me for website development, managed hosting, or marketing services, I may receive authorised access to your WooCommerce or Shopify store, courier dashboards such as Shiprocket or Delhivery, Advertising &amp; Social media accounts such as Meta or Google.
+              </p>
+              <p class="text-sm sm:text-[0.94rem] text-slate-700 leading-relaxed">
+                I use this access to deliver the agreed services, review store performance, manage campaigns, and verify monthly delivered order volumes where relevant.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. How I Use Your Information -->
+        <section id="how-i-use" class="policy-section py-8">
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight mb-5">3. How I Use Your Information</h2>
+
+          <ul class="space-y-3 mb-6">
+            <li class="flex items-start gap-3 text-slate-700">
+              <svg class="w-4 h-4 text-slate-500 mt-1.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>I use information where necessary to build, host, maintain, and improve your website.</span>
+            </li>
+            <li class="flex items-start gap-3 text-slate-700">
+              <svg class="w-4 h-4 text-slate-500 mt-1.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>I use information to plan, manage, and optimise marketing campaigns.</span>
+            </li>
+            <li class="flex items-start gap-3 text-slate-700">
+              <svg class="w-4 h-4 text-slate-500 mt-1.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>I use information to send proposals, invoices, and official project updates by email.</span>
+            </li>
+            <li class="flex items-start gap-3 text-slate-700">
+              <svg class="w-4 h-4 text-slate-500 mt-1.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>I use information to coordinate day-to-day work by phone or WhatsApp.</span>
+            </li>
+            <li class="flex items-start gap-3 text-slate-700">
+              <svg class="w-4 h-4 text-slate-500 mt-1.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>I use information to verify delivered orders, advertising metrics, and agreed performance fees.</span>
+            </li>
+            <li class="flex items-start gap-3 text-slate-700">
+              <svg class="w-4 h-4 text-slate-500 mt-1.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>I use information to maintain business, tax, accounting, and legal records.</span>
+            </li>
+            <li class="flex items-start gap-3 text-slate-700">
+              <svg class="w-4 h-4 text-slate-500 mt-1.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>I use information to protect my website, accounts, and services against misuse.</span>
+            </li>
+          </ul>
+
+          <div class="callout-box rounded-xl bg-slate-100/90 border border-slate-200 px-5 py-4 text-slate-900 text-sm sm:text-[0.95rem] font-medium leading-relaxed">
+            I do not sell your personal information or use confidential client business information for unrelated purposes.
+          </div>
+        </section>
+
+        <!-- 4. Your Store's Customers & Business Data -->
+        <section id="store-data" class="policy-section py-8">
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight mb-4">4. Your Store's Customers &amp; Business Data</h2>
+
+          <div class="space-y-4 text-slate-700 leading-relaxed mb-5">
+            <p>When your store is hosted on my managed cloud servers, your customers may provide information such as their names, phone numbers, shipping addresses, and order details through your store.</p>
+            <p>I access and handle this information only as reasonably necessary to provide the agreed hosting, development, maintenance, support, or marketing services, subject to applicable law and our agreement.</p>
+            <p>Depending on the processing activity and applicable law, you may be responsible for determining how your store collects and uses customer information, while I may process that information on your behalf for the services I provide.</p>
+            <p>You are responsible for maintaining appropriate privacy information on your own store and obtaining any consent required for your customer marketing, including WhatsApp, SMS, or email campaigns. My own legal responsibilities remain applicable to the extent required by law.</p>
+          </div>
+
+          <!-- Emerald-tinted Confidentiality Callout Box -->
+          <div class="callout-box rounded-xl bg-[#ecfdf5] border border-emerald-200 border-l-4 border-l-[#10b981] p-5">
+            <p class="text-sm sm:text-[0.95rem] text-emerald-950 leading-relaxed">
+              <strong class="font-semibold text-[#065f46]">Confidentiality:</strong> I do not sell or rent your customer lists, supplier details, product information, or confidential store revenue data to third parties or competitors. Information will only be shared where necessary for the services, authorised by you, or required or permitted by law.
+            </p>
+          </div>
+        </section>
+
+        <!-- 5. Third-Party Tools & Payments -->
+        <section id="third-party-tools" class="policy-section py-8">
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight mb-5">5. Third-Party Tools &amp; Payments</h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+            <!-- Cloud & Tools -->
+            <div class="editorial-card rounded-xl border border-slate-200 bg-slate-50/60 p-5 flex flex-col gap-2">
+              <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Cloud &amp; Tools</div>
+              <p class="text-sm sm:text-[0.94rem] text-slate-700 leading-relaxed">
+                To operate my website and provide my services, I may use third-party providers for cloud hosting, website security, Cloudflare, email, analytics, and advertising, where those services are enabled. Relevant information may be processed by these providers as necessary to deliver their services.
+              </p>
+            </div>
+
+            <!-- Payments & Channels -->
+            <div class="editorial-card rounded-xl border border-slate-200 bg-slate-50/60 p-5 flex flex-col gap-2">
+              <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Payments &amp; Channels</div>
+              <p class="text-sm sm:text-[0.94rem] text-slate-700 leading-relaxed">
+                Payments may be made through banking channels such as UPI, NEFT, or IMPS, or through payment providers such as Cashfree, Razorpay where available. Payment providers handle payment processing under their applicable terms.
+              </p>
+            </div>
+          </div>
+
+          <!-- Indigo/Slate-tinted Callout -->
+          <div class="callout-box rounded-xl bg-indigo-50/70 border border-indigo-200/80 px-5 py-4 flex items-start gap-3">
+            <svg class="w-4 h-4 text-indigo-600 mt-1 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+            <p class="text-sm sm:text-[0.94rem] text-slate-800 leading-relaxed">
+              I do not intentionally collect or store your full credit or debit card numbers or banking passwords on my own servers.
+            </p>
+          </div>
+        </section>
+
+        <!-- 6. Your Privacy Rights & Data Retention -->
+        <section id="rights-retention" class="policy-section py-8">
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight mb-4">6. Your Privacy Rights &amp; Data Retention</h2>
+          <div class="space-y-4 text-slate-700 leading-relaxed">
+            <p>You may contact me to request access to, correction of, or deletion of your personal information, or to raise a privacy concern. You may also request to stop receiving promotional messages.</p>
+            <p>Email your request to <a href="mailto:contact@heyiamfaiz.com" class="font-medium text-slate-900 underline decoration-slate-300 underline-offset-4 hover:decoration-slate-900 transition-colors">contact@heyiamfaiz.com</a>. I will handle it in accordance with applicable law.</p>
+            <p>Some records, including proposals, project emails, invoices, transaction records, and contractual communications, may need to be retained for tax, accounting, legal compliance, or dispute resolution. Where retention is legally required, those records may not be deleted simply because you request deletion.</p>
+            <p>I retain other information only for as long as reasonably necessary for the purposes described in this policy, subject to applicable legal requirements.</p>
+          </div>
+        </section>
+
+        <!-- 7. Data Security -->
+        <section id="data-security" class="policy-section py-8">
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight mb-4">7. Data Security</h2>
+
+          <p class="text-slate-700 leading-relaxed mb-5">
+            I use reasonable security measures, which may include SSL/TLS encryption, server firewalls, restricted account access, and backups where available, to help protect information.
+          </p>
+
+          <!-- Amber-tinted Callout Box -->
+          <div class="callout-box rounded-xl bg-[#fffbeb] border border-amber-200 border-l-4 border-l-[#f59e0b] p-5">
+            <p class="text-sm sm:text-[0.95rem] text-[#92400e] leading-relaxed">
+              No internet transmission or cloud service can be guaranteed completely secure. I therefore cannot promise absolute security. Any security incident will be handled in accordance with applicable legal requirements.
+            </p>
+          </div>
+        </section>
+
+        <!-- 8. Updates, Grievances & Contact -->
+        <section id="updates-contact" class="policy-section pt-8">
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight mb-4">8. Updates, Grievances &amp; Contact</h2>
+
+          <p class="text-slate-700 leading-relaxed mb-5">
+            This policy may be updated when my services, data-handling practices, or legal obligations change. The latest version will be published on heyiamfaiz.com.
+          </p>
+
+          <!-- Clean Contact Card -->
+          <div class="callout-box rounded-2xl bg-slate-900 text-white p-6 sm:p-8 shadow-md flex flex-col sm:flex-row sm:items-center justify-between gap-5 mb-5">
+            <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+              For privacy questions, data requests, or grievances, contact Mohd Faiz at <a href="mailto:contact@heyiamfaiz.com" class="text-[#D9F99D] underline underline-offset-2 hover:text-white transition-colors">contact@heyiamfaiz.com</a>.
+            </p>
+
+            <a href="mailto:contact@heyiamfaiz.com" class="no-print inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#D9F99D] text-slate-950 font-semibold text-sm hover:brightness-95 transition-all shrink-0 shadow-sm">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              contact@heyiamfaiz.com
+            </a>
+          </div>
+
+          <p class="text-slate-700 leading-relaxed">
+            This policy is governed by applicable Indian law, including relevant data protection requirements.
+          </p>
+        </section>
+
+      </article>
+    </div>
+  </main>
+
+  <!-- =================================================================
+       CLEAN FOOTER (No Top Header)
+  ================================================================== -->
+  <footer class="border-t border-slate-200 bg-white mt-12">
+    <div class="max-w-[1120px] mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-sm text-slate-600">
+      <p>
+        <a href="https://heyiamfaiz.com" class="font-medium text-slate-700 hover:text-slate-900 underline decoration-slate-300 underline-offset-4">Home</a> &bull;
+        <a href="https://heyiamfaiz.com/about.html" class="font-medium text-slate-700 hover:text-slate-900 underline decoration-slate-300 underline-offset-4">About</a> &bull;
+        <a href="https://heyiamfaiz.com/terms-and-conditions.html" class="font-medium text-slate-700 hover:text-slate-900 underline decoration-slate-300 underline-offset-4">Terms &amp; Conditions</a> &bull;
+        <a href="https://heyiamfaiz.com/refund-policy.html" class="font-medium text-slate-700 hover:text-slate-900 underline decoration-slate-300 underline-offset-4">Refund Policy</a> &bull;
+        <a href="https://heyiamfaiz.com/privacy-policy.html" aria-current="page" class="font-semibold text-slate-900 underline decoration-slate-900 underline-offset-4">Privacy Policy</a>
+      </p>
+      <p class="text-xs text-slate-500">
+        &copy; 2026 Mohd Faiz &bull; heyiamfaiz.com
+      </p>
+    </div>
+  </footer>
+
+  <!-- =================================================================
+       INLINE JAVASCRIPT (Scroll-spy, Mobile Accordion, Print, Copy Email)
+  ================================================================== -->
+  <script>
+    (function () {
+      // 1. Collapsible Mobile "Jump to section" Accordion
+      var tocToggle = document.getElementById('mobile-toc-toggle');
+      var tocPanel = document.getElementById('mobile-toc-panel');
+      var tocChevron = document.getElementById('mobile-toc-chevron');
+      var mobileLinks = document.querySelectorAll('.mobile-toc-link');
+
+      if (tocToggle && tocPanel) {
+        tocToggle.addEventListener('click', function () {
+          var isOpen = tocPanel.classList.toggle('open');
+          tocToggle.setAttribute('aria-expanded', String(isOpen));
+          if (tocChevron) {
+            tocChevron.style.transform = isOpen ? 'rotate(180deg)' : 'rotate(0deg)';
+          }
+        });
+
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            tocPanel.classList.remove('open');
+            tocToggle.setAttribute('aria-expanded', 'false');
+            if (tocChevron) {
+              tocChevron.style.transform = 'rotate(0deg)';
+            }
+          });
+        });
+      }
+
+      // 3. Desktop Sidebar TOC Active Scroll-Spy Highlight
+      var sections = document.querySelectorAll('section.policy-section[id]');
+      var desktopLinks = document.querySelectorAll('#desktop-toc-sidebar .toc-link');
+
+      function setActiveLink(id) {
+        desktopLinks.forEach(function (link) {
+          if (link.getAttribute('href') === '#' + id) {
+            link.classList.add('active');
+          } else {
+            link.classList.remove('active');
+          }
+        });
+      }
+
+      if ('IntersectionObserver' in window && sections.length && desktopLinks.length) {
+        setActiveLink(sections[0].id);
+
+        var observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                setActiveLink(entry.target.id);
+              }
+            });
+          },
+          {
+            rootMargin: '-18% 0px -68% 0px',
+            threshold: 0
+          }
+        );
+
+        sections.forEach(function (sec) {
+          observer.observe(sec);
+        });
+      }
+
+      // 4. Copy Email Helper (iframe-safe execCommand fallback)
+      var copyBtn = document.getElementById('copy-email-btn');
+      var copyLabel = document.getElementById('copy-email-label');
+
+      if (copyBtn && copyLabel) {
+        copyBtn.addEventListener('click', function () {
+          var email = 'contact@heyiamfaiz.com';
+          var tempInput = document.createElement('textarea');
+          tempInput.value = email;
+          tempInput.setAttribute('readonly', '');
+          tempInput.style.position = 'absolute';
+          tempInput.style.left = '-9999px';
+          document.body.appendChild(tempInput);
+          tempInput.select();
+
+          try {
+            document.execCommand('copy');
+            copyLabel.textContent = 'Copied!';
+            setTimeout(function () {
+              copyLabel.textContent = 'Copy Email';
+            }, 2000);
+          } catch (err) {
+            copyLabel.textContent = email;
+          }
+
+          document.body.removeChild(tempInput);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
