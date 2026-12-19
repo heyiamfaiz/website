@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Refund Policy — Faiz, Digital Strategist | heyiamfaiz.com</title>
+  <meta name="description" content="Refund Policy for services purchased through heyiamfaiz.com, owned and operated by Mohd Faiz — cancellations, 24-hour rule, 14-day commitment, and refund process." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              DEFAULT: '#0F4C3A',
+              hover: '#0B3A2C',
+              soft: '#ECF5F1',
+              border: '#CDE2D9',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* =====================================================================
+       BASE TYPOGRAPHY & ACCESSIBILITY
+    ===================================================================== */
+    html {
+      font-size: 16px;
+      scroll-padding-top: 28px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      background-color: #F8FAFC;
+      color: #0F172A;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* Active Table of Contents Link Highlight */
+    .toc-link {
+      position: relative;
+      transition: all 0.16s ease;
+    }
+
+    .toc-link.active {
+      color: #0F4C3A;
+      font-weight: 600;
+      background-color: #ECF5F1;
+      border-left-color: #0F4C3A;
+    }
+
+    /* Mobile details/summary styling */
+    details.mobile-toc summary {
+      list-style: none;
+    }
+    details.mobile-toc summary::-webkit-details-marker {
+      display: none;
+    }
+    details.mobile-toc[open] summary svg.chevron {
+      transform: rotate(180deg);
+    }
+
+    /* Subtle hover lift for cards */
+    .sub-card {
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+    }
+
+    .sub-card:hover {
+      border-color: #0F4C3A;
+      box-shadow: 0 8px 22px -6px rgba(15, 76, 58, 0.09);
+      transform: translateY(-1px);
+    }
+
+    /* =====================================================================
+       CLEAN PRINT / SAVE AS PDF STYLES
+    ===================================================================== */
+    @media print {
+      body {
+        background: #FFFFFF !important;
+        color: #111111 !important;
+        font-size: 10.5pt !important;
+        line-height: 1.5 !important;
+      }
+
+      .no-print,
+      #mobile-toc-wrapper,
+      #desktop-toc-sidebar {
+        display: none !important;
+      }
+
+      main {
+        padding: 0 !important;
+        margin: 0 !important;
+        max-width: 100% !important;
+      }
+
+      .print-full-width {
+        display: block !important;
+        max-width: 100% !important;
+        width: 100% !important;
+      }
+
+      .doc-article-card {
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+      }
+
+      section.policy-section {
+        break-inside: avoid;
+        padding: 12px 0 !important;
+        margin: 0 !important;
+        border-bottom: 1px solid #E2E8F0 !important;
+      }
+
+      a {
+        color: #111111 !important;
+        text-decoration: underline !important;
+      }
+
+      .print-header {
+        display: block !important;
+        margin-bottom: 14px;
+        border-bottom: 2px solid #111111;
+        padding-bottom: 8px;
+      }
+    }
+
+    .print-header {
+      display: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- =================================================================
+       MAIN CONTENT (NO Top Header / NO Sticky Navbar)
+  ================================================================== -->
+  <main class="flex-1 w-full max-w-[1120px] mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 lg:py-16">
+
+    <!-- Print-only Document Title -->
+    <div class="print-header">
+      <div class="text-xs uppercase tracking-wider text-slate-500">heyiamfaiz.com &middot; Mohd Faiz</div>
+      <div class="text-xl font-bold">Refund Policy</div>
+    </div>
+
+    <!-- Mobile Collapsible Table of Contents (< 900px) -->
+    <div id="mobile-toc-wrapper" class="no-print lg:hidden mb-6">
+      <details class="mobile-toc bg-white border border-slate-200 rounded-xl shadow-sm overflow-hidden">
+        <summary class="w-full px-4 py-3.5 flex items-center justify-between text-left text-sm font-semibold text-slate-900 hover:bg-slate-50 transition-colors cursor-pointer select-none">
+          <span class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" x2="21" y1="6" y2="6"></line><line x1="8" x2="21" y1="12" y2="12"></line><line x1="8" x2="21" y1="18" y2="18"></line><line x1="3" x2="3.01" y1="6" y2="6"></line><line x1="3" x2="3.01" y1="12" y2="12"></line><line x1="3" x2="3.01" y1="18" y2="18"></line></svg>
+            Jump to section
+          </span>
+          <svg class="chevron w-4 h-4 text-slate-500 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg>
+        </summary>
+        <nav aria-label="Mobile Table of Contents" class="border-t border-slate-100 bg-slate-50/60 p-2 flex flex-col gap-0.5 text-sm">
+          <a href="#general-rule" class="mobile-toc-link px-3 py-2 rounded-lg text-slate-700 hover:bg-white hover:text-brand transition-colors">1. General Refund Rule</a>
+          <a href="#official-requests" class="mobile-toc-link px-3 py-2 rounded-lg text-slate-700 hover:bg-white hover:text-brand transition-colors">2. Official Cancellation Requests</a>
+          <a href="#within-24-hours" class="mobile-toc-link px-3 py-2 rounded-lg text-slate-700 hover:bg-white hover:text-brand transition-colors">3. Cancellation Within 24 Hours</a>
+          <a href="#after-work-begins" class="mobile-toc-link px-3 py-2 rounded-lg text-slate-700 hover:bg-white hover:text-brand transition-colors">4. Cancellation After Work Begins</a>
+          <a href="#pausing-services" class="mobile-toc-link px-3 py-2 rounded-lg text-slate-700 hover:bg-white hover:text-brand transition-colors">5. Pausing Marketing Services</a>
+          <a href="#non-qualifying" class="mobile-toc-link px-3 py-2 rounded-lg text-slate-700 hover:bg-white hover:text-brand transition-colors">6. Non-Qualifying Situations</a>
+          <a href="#14-day-commitment" class="mobile-toc-link px-3 py-2 rounded-lg text-slate-700 hover:bg-white hover:text-brand transition-colors">7. 14-Day Commitment</a>
+          <a href="#payment-disputes" class="mobile-toc-link px-3 py-2 rounded-lg text-slate-700 hover:bg-white hover:text-brand transition-colors">8. Payment Disputes</a>
+          <a href="#how-to-request" class="mobile-toc-link px-3 py-2 rounded-lg text-slate-700 hover:bg-white hover:text-brand transition-colors">9. How to Request a Refund</a>
+          <a href="#contact" class="mobile-toc-link px-3 py-2 rounded-lg text-slate-700 hover:bg-white hover:text-brand transition-colors">Contact</a>
+        </nav>
+      </details>
+    </div>
+
+    <!-- 2-Column Editorial Layout on Desktop -->
+    <div class="grid grid-cols-1 lg:grid-cols-[260px_minmax(0,1fr)] gap-8 lg:gap-10 items-start print-full-width">
+
+      <!-- Left Sticky Table of Contents Sidebar (Desktop) -->
+      <aside id="desktop-toc-sidebar" class="no-print hidden lg:block sticky top-8">
+        <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm">
+          <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 px-3 mb-2.5">
+            On this page
+          </p>
+          <nav aria-label="Table of Contents" class="flex flex-col gap-0.5 text-[0.855rem]">
+            <a href="#general-rule" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">1. General Refund Rule</a>
+            <a href="#official-requests" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">2. Official Requests</a>
+            <a href="#within-24-hours" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">3. Within 24 Hours</a>
+            <a href="#after-work-begins" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">4. After Work Begins</a>
+            <a href="#pausing-services" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">5. Pausing Marketing</a>
+            <a href="#non-qualifying" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">6. Non-Qualifying</a>
+            <a href="#14-day-commitment" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">7. 14-Day Commitment</a>
+            <a href="#payment-disputes" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">8. Payment Disputes</a>
+            <a href="#how-to-request" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">9. How to Request</a>
+            <a href="#contact" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">Contact</a>
+          </nav>
+        </div>
+      </aside>
+
+      <!-- Right Main Document Article Card -->
+      <article class="doc-article-card bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 lg:p-10 shadow-sm">
+
+        <!-- Title, Metadata & Inline Print Button -->
+        <header class="pb-7 mb-7 border-b border-slate-200">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-soft border border-brand-border text-brand text-xs font-semibold tracking-wide">
+              <span class="w-1.5 h-1.5 rounded-full bg-brand"></span>
+              Legal &amp; Billing Policy
+            </div>
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">
+            Refund Policy 💸
+          </h1>
+
+          <p class="text-base text-slate-600 leading-relaxed mb-6">
+            This Refund Policy applies to services purchased through <a href="https://heyiamfaiz.com" class="font-medium text-brand underline underline-offset-2 hover:text-brand-hover">heyiamfaiz.com</a>, owned and operated by Mohd Faiz. It explains when you can cancel a service, when a refund may be available, and how to request one. Please read it alongside my <a href="https://heyiamfaiz.com/terms-and-conditions.html" class="font-medium text-brand underline underline-offset-2 hover:text-brand-hover">Terms &amp; Conditions</a> and <a href="https://heyiamfaiz.com/privacy-policy.html" class="font-medium text-brand underline underline-offset-2 hover:text-brand-hover">Privacy Policy</a>.
+          </p>
+
+          <!-- Compact Summary Highlights Strip -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="px-4 py-3 rounded-xl bg-slate-50 border border-slate-200/80">
+              <div class="text-xs font-semibold uppercase tracking-wide text-slate-500 mb-0.5">Initial Window</div>
+              <div class="text-sm font-semibold text-slate-900">24-hour full refund window before work starts</div>
+            </div>
+            <div class="px-4 py-3 rounded-xl bg-slate-50 border border-slate-200/80">
+              <div class="text-xs font-semibold uppercase tracking-wide text-slate-500 mb-0.5">Retainer Flexibility</div>
+              <div class="text-sm font-semibold text-slate-900">45-day marketing pause</div>
+            </div>
+            <div class="px-4 py-3 rounded-xl bg-slate-50 border border-slate-200/80">
+              <div class="text-xs font-semibold uppercase tracking-wide text-slate-500 mb-0.5">Approved Credit</div>
+              <div class="text-sm font-semibold text-slate-900">5–7 business days processing</div>
+            </div>
+          </div>
+        </header>
+
+        <!-- Sections Container -->
+        <div class="divide-y divide-slate-200/80">
+
+          <!-- 1. General Refund Rule -->
+          <section id="general-rule" class="policy-section py-7 first:pt-0">
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-4">1. General Refund Rule</h2>
+            <div class="space-y-4 text-slate-700">
+              <p>I reserve time, hosting resources, software licences, and strategic work for each client. Payments are generally non-refundable once project-specific work has started, subject to the refund conditions below and applicable law.</p>
+              <p>This applies to website booking payments, final delivery milestones, annual hosting and maintenance renewals, marketing retainers, and performance fees that have already been earned.</p>
+            </div>
+          </section>
+
+          <!-- 2. Official Cancellation Requests -->
+          <section id="official-requests" class="policy-section py-7">
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-4">2. Official Cancellation Requests</h2>
+            <div class="space-y-4 text-slate-700">
+              <p>All official cancellation, pause, and billing review requests must be sent by email to <a href="mailto:contact@heyiamfaiz.com" class="font-medium text-brand underline underline-offset-2 hover:text-brand-hover">contact@heyiamfaiz.com</a>. WhatsApp messages and calls may be used for coordination, but the request must be confirmed by email.</p>
+            </div>
+          </section>
+
+          <!-- 3. Cancellation Within 24 Hours -->
+          <section id="within-24-hours" class="policy-section py-7">
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-4">3. Cancellation Within 24 Hours</h2>
+            <div class="space-y-4 text-slate-700">
+              <p>You may request a full refund within 24 hours of your initial payment, provided project-specific work has not started.</p>
+              <p>Work is considered started when I begin activities such as server provisioning, domain or hosting setup, onboarding, account access requests, audits, research, planning, or execution.</p>
+            </div>
+          </section>
+
+          <!-- 4. Cancellation After Work Begins (2x2 Grid) -->
+          <section id="after-work-begins" class="policy-section py-7">
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-5">4. Cancellation After Work Begins</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <!-- Card 1: E-commerce website builds -->
+              <div class="sub-card rounded-xl border border-slate-200 bg-slate-50/70 p-5 flex flex-col gap-3">
+                <h3 class="font-display text-base font-bold text-slate-900">E-commerce website builds</h3>
+                <p class="text-sm text-slate-700 leading-relaxed">Once project-specific work begins, the booking payment is generally non-refundable because it covers reserved development time, setup, and applicable resources. Once the staging website is delivered, the final milestone becomes due according to the <a href="https://heyiamfaiz.com/terms-and-conditions.html" class="font-medium text-brand underline underline-offset-2 hover:text-brand-hover">Terms &amp; Conditions</a> and your written proposal.</p>
+                <p class="text-sm text-slate-700 leading-relaxed">If you cancel after work has started, the amounts payable and any refund due will be assessed against completed work, agreed milestones, and applicable law.</p>
+              </div>
+
+              <!-- Card 2: Marketing sprints and monthly retainers -->
+              <div class="sub-card rounded-xl border border-slate-200 bg-slate-50/70 p-5 flex flex-col gap-3">
+                <h3 class="font-display text-base font-bold text-slate-900">Marketing sprints and monthly retainers</h3>
+                <p class="text-sm text-slate-700 leading-relaxed">Marketing services may involve strategy, tracking setup, testing, and ongoing optimisation. If you cancel during an initial commitment period or an active monthly billing cycle, the agreed fees for that period remain payable, subject to applicable law and your contract. Unused days or remaining sprint time are not automatically refundable.</p>
+              </div>
+
+              <!-- Card 3: Annual hosting and maintenance -->
+              <div class="sub-card rounded-xl border border-slate-200 bg-slate-50/70 p-5 flex flex-col gap-3">
+                <h3 class="font-display text-base font-bold text-slate-900">Annual hosting and maintenance</h3>
+                <p class="text-sm text-slate-700 leading-relaxed">Annual renewals are generally non-refundable once the new service period begins, subject to applicable law.</p>
+              </div>
+
+              <!-- Card 4: Third-party advertising spend -->
+              <div class="sub-card rounded-xl border border-slate-200 bg-slate-50/70 p-5 flex flex-col gap-3">
+                <h3 class="font-display text-base font-bold text-slate-900">Third-party advertising spend</h3>
+                <p class="text-sm text-slate-700 leading-relaxed">Advertising budgets are paid directly by you to platforms such as Meta and Google. I do not collect or hold these advertising budgets, so requests for their refund must be made to the relevant platform.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- 5. Pausing Marketing Services -->
+          <section id="pausing-services" class="policy-section py-7">
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-4">5. Pausing Marketing Services</h2>
+            <div class="space-y-4 text-slate-700">
+              <p>You may request one pause of up to 45 consecutive days for an ongoing marketing service by emailing <a href="mailto:contact@heyiamfaiz.com" class="font-medium text-brand underline underline-offset-2 hover:text-brand-hover">contact@heyiamfaiz.com</a>.</p>
+              <p>Any unused prepaid retainer amount may be held as non-refundable service credit, subject to written confirmation. The credit must be used within 90 days of the original payment date unless otherwise agreed in writing or required by law.</p>
+            </div>
+          </section>
+
+          <!-- 6. Situations That Do Not Automatically Qualify for a Refund -->
+          <section id="non-qualifying" class="policy-section py-7">
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-4">6. Situations That Do Not Automatically Qualify for a Refund</h2>
+
+            <ul class="space-y-3 mb-5">
+              <li class="flex items-start gap-3 text-slate-700">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400 mt-2.5 shrink-0" aria-hidden="true"></span>
+                <span>A refund is not automatically due because of lower-than-expected sales, profits, or return on ad spend (ROAS). Marketing results depend on market demand, pricing, advertising algorithms, and courier delivery or RTO rates.</span>
+              </li>
+              <li class="flex items-start gap-3 text-slate-700">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400 mt-2.5 shrink-0" aria-hidden="true"></span>
+                <span>A refund is not automatically due because of changes in your business direction, products, or design preferences after a deliverable has been approved.</span>
+              </li>
+              <li class="flex items-start gap-3 text-slate-700">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400 mt-2.5 shrink-0" aria-hidden="true"></span>
+                <span>A refund is not automatically due for delays caused by missing product photos, text, feedback, access, GST information, payment gateway KYC, or courier verification from your side.</span>
+              </li>
+              <li class="flex items-start gap-3 text-slate-700">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400 mt-2.5 shrink-0" aria-hidden="true"></span>
+                <span>A refund is not automatically due for third-party account bans, advertising rejections, payment holds, or service interruptions outside my reasonable control.</span>
+              </li>
+            </ul>
+
+            <p class="text-slate-700 font-medium">These conditions do not remove any rights you may have under applicable law.</p>
+          </section>
+
+          <!-- 7. When a Refund Will Apply: 14-Day Commitment (Emerald/Teal Callout) -->
+          <section id="14-day-commitment" class="policy-section py-7">
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-4">7. When a Refund Will Apply: 14-Day Commitment</h2>
+
+            <div class="rounded-xl bg-emerald-50/75 border border-emerald-200 border-l-4 border-l-emerald-700 p-5 sm:p-6 space-y-4 text-slate-800">
+              <p>You may qualify for a refund of the affected active milestone if either of the following occurs: I fail to initiate your project within 14 consecutive days after receiving your cleared payment and all required onboarding assets and access.</p>
+              <p>You may also qualify if I remain completely inactive and unresponsive for 14 consecutive business days without prior notice, excluding delays caused by pending information or access from your side.</p>
+              <p>If either condition applies, I will review the work completed and the applicable agreement to determine the refund due for the affected milestone.</p>
+
+              <!-- Distinct muted callout for Unavoidable events -->
+              <div class="mt-2 p-4 rounded-lg bg-white/80 border border-emerald-200/80 text-sm text-slate-700">
+                <p><strong class="text-slate-900 font-semibold">Unavoidable events:</strong> These inactivity conditions may be affected by events beyond reasonable human control, such as serious medical emergencies, natural disasters, government-mandated internet shutdowns, or major cloud infrastructure outages. In such cases, timelines may be reasonably extended.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- 8. Payment Disputes (Amber Callout) -->
+          <section id="payment-disputes" class="policy-section py-7">
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-4">8. Payment Disputes</h2>
+
+            <div class="rounded-xl bg-amber-50/80 border border-amber-200 border-l-4 border-l-amber-500 p-5 sm:p-6 space-y-4 text-amber-950">
+              <p>If you believe a payment is incorrect or unauthorised, contact me promptly so we can review it. Please do not make a false payment dispute for work you authorised and received.</p>
+              <p>Legitimate disputes and your rights under applicable law remain unaffected. Eligible unpaid invoices may be pursued through contractual and statutory recovery processes, including the MSMED Act where applicable.</p>
+            </div>
+          </section>
+
+          <!-- 9. How to Request a Refund + Timeline Pill Strip -->
+          <section id="how-to-request" class="policy-section py-7">
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-4">9. How to Request a Refund</h2>
+
+            <div class="space-y-4 text-slate-700 mb-6">
+              <p>Email <a href="mailto:contact@heyiamfaiz.com" class="font-medium text-brand underline underline-offset-2 hover:text-brand-hover">contact@heyiamfaiz.com</a> from your project email address and include your name, invoice number, service purchased, and reason for the request.</p>
+              <p>I aim to review and respond to qualifying requests within five business days. This is a response target, not a guarantee that every request will qualify for a refund. If a refund is approved, it will be processed and credited to your original payment method within 5–7 business days.</p>
+            </div>
+
+            <!-- Compact Visual Timeline Pill Strip -->
+            <div class="flex flex-col sm:flex-row sm:items-center gap-2.5 sm:gap-2 p-4 rounded-xl bg-slate-50 border border-slate-200">
+              <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-white border border-slate-200 text-xs font-semibold text-slate-900 shadow-xs">
+                <span class="w-5 h-5 rounded-full bg-brand text-white flex items-center justify-center text-[0.7rem]">1</span>
+                Email Request
+              </div>
+
+              <svg class="hidden sm:block w-4 h-4 text-slate-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+
+              <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-white border border-slate-200 text-xs font-semibold text-slate-900 shadow-xs">
+                <span class="w-5 h-5 rounded-full bg-brand text-white flex items-center justify-center text-[0.7rem]">2</span>
+                5 business days (review target)
+              </div>
+
+              <svg class="hidden sm:block w-4 h-4 text-slate-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+
+              <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-brand-soft border border-brand-border text-xs font-semibold text-brand shadow-xs">
+                <span class="w-5 h-5 rounded-full bg-brand text-white flex items-center justify-center text-[0.7rem]">3</span>
+                5–7 business days (credit to original method)
+              </div>
+            </div>
+          </section>
+
+          <!-- Contact Box -->
+          <section id="contact" class="policy-section py-7">
+            <div class="bg-slate-900 text-white rounded-2xl p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+              <div>
+                <h2 class="font-display text-xl sm:text-2xl font-bold text-white mb-2">Contact</h2>
+                <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                  For cancellation, billing, or refund questions, contact <a href="mailto:contact@heyiamfaiz.com" class="text-[#D9F99D] underline underline-offset-2 hover:text-white transition-colors">contact@heyiamfaiz.com</a>.
+                </p>
+              </div>
+              <a href="mailto:contact@heyiamfaiz.com" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#D9F99D] text-slate-950 font-semibold text-sm hover:brightness-95 transition-all shrink-0">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                contact@heyiamfaiz.com
+              </a>
+            </div>
+          </section>
+
+        </div>
+
+        <!-- Bottom Policy Cross-Links Inside the Page Card -->
+        <div class="mt-2 pt-6 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-sm text-slate-600">
+          <p>
+            <a href="https://heyiamfaiz.com" class="font-medium text-brand underline underline-offset-2 hover:text-brand-hover">Home</a> &bull;
+            <a href="https://heyiamfaiz.com/about.html" class="font-medium text-brand underline underline-offset-2 hover:text-brand-hover">About</a> &bull;
+            <a href="https://heyiamfaiz.com/terms-and-conditions.html" class="font-medium text-brand underline underline-offset-2 hover:text-brand-hover">Terms &amp; Conditions</a> &bull;
+            <a href="https://heyiamfaiz.com/privacy-policy.html" class="font-medium text-brand underline underline-offset-2 hover:text-brand-hover">Privacy Policy</a> &bull;
+            <a href="https://heyiamfaiz.com/refund-policy.html" aria-current="page" class="font-semibold text-slate-900 underline underline-offset-2">Refund Policy</a>
+          </p>
+          <a href="https://heyiamfaiz.com" class="no-print text-xs font-medium text-slate-500 hover:text-brand transition-colors">&larr; Back to Home</a>
+        </div>
+
+      </article>
+    </div>
+  </main>
+
+  <!-- =================================================================
+       INTERACTIVE SCRIPTS (Mobile TOC auto-close, ScrollSpy)
+  ================================================================== -->
+  <script>
+    (function () {
+      // 1. Auto-close mobile <details> TOC on link click
+      const mobileDetails = document.querySelector('details.mobile-toc');
+      const mobileLinks = document.querySelectorAll('.mobile-toc-link');
+      if (mobileDetails && mobileLinks.length) {
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileDetails.removeAttribute('open');
+          });
+        });
+      }
+
+      // 2. Desktop Sidebar TOC Active Section Highlight (ScrollSpy)
+      const sections = document.querySelectorAll('section.policy-section[id]');
+      const desktopLinks = document.querySelectorAll('#desktop-toc-sidebar .toc-link');
+
+      function setActiveLink(id) {
+        desktopLinks.forEach(function (link) {
+          if (link.getAttribute('href') === '#' + id) {
+            link.classList.add('active');
+          } else {
+            link.classList.remove('active');
+          }
+        });
+      }
+
+      if ('IntersectionObserver' in window && sections.length && desktopLinks.length) {
+        setActiveLink(sections[0].id);
+
+        const observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                setActiveLink(entry.target.id);
+              }
+            });
+          },
+          {
+            rootMargin: '-15% 0px -70% 0px',
+            threshold: 0
+          }
+        );
+
+        sections.forEach(function (sec) {
+          observer.observe(sec);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
