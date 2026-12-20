@@ -1,61 +1,44 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Hey 👋 I am Faiz, a Digital Strategist. I have been working as a solopreneur since 2021.">
-  <meta name="author" content="Faiz, Digital Strategist ">
-  <meta name="robots" content="index, follow">
+  <meta name="description" content="Hey 👋 I am Faiz, a Digital Strategist. I have been working as a solopreneur since 2021." />
+  <meta name="author" content="Faiz, Digital Strategist" />
+  <meta name="robots" content="index, follow" />
   <script src="tag.js"></script>
-  <title>About Me | Faiz, Digital Strategist </title>
-  <link rel="icon" type="image/png" sizes="32x32" href="logo.png">
+  <title>About Me | Faiz, Digital Strategist</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="logo.png" />
 
-  <!-- Google Fonts: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
-          },
-          colors: {
-            canvas: '#fafafa',
-            ink: '#0f172a',
-            body: '#334155',
-            muted: '#64748b',
-            hairline: '#e5e7eb',
-            accent: '#4f46e5',
-          }
-        }
-      }
-    };
-  </script>
-
   <style>
-    /* =====================================================================
-       BASE EDITORIAL TYPOGRAPHY & ACCESSIBILITY
-    ===================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
     html {
       font-size: 16px;
+      scroll-behavior: smooth;
       scroll-padding-top: 28px;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
     }
 
     body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
       background-color: #fafafa;
       color: #334155;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       line-height: 1.7;
-      overflow-x: hidden;
+      overflow-x: clip;
     }
 
-    /* Accessible keyboard focus states */
     a:focus-visible,
     button:focus-visible,
     summary:focus-visible {
@@ -64,9 +47,145 @@
       border-radius: 6px;
     }
 
-    /* Desktop Sticky Table of Contents active link */
+    main {
+      flex: 1 0 auto;
+      width: 100%;
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 40px 16px;
+    }
+
+    .mobile-toc-wrap {
+      margin-bottom: 28px;
+    }
+
+    details.mobile-toc {
+      background-color: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+      overflow: hidden;
+    }
+
+    details.mobile-toc summary {
+      list-style: none;
+      width: 100%;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-align: left;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: #0f172a;
+      cursor: pointer;
+      user-select: none;
+      transition: background-color 0.16s ease;
+    }
+
+    details.mobile-toc summary:hover {
+      background-color: #f8fafc;
+    }
+
+    details.mobile-toc summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .mobile-toc-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .mobile-toc-label svg,
+    details.mobile-toc summary svg.chevron {
+      width: 16px;
+      height: 16px;
+      color: #64748b;
+      flex-shrink: 0;
+    }
+
+    details.mobile-toc summary svg.chevron {
+      transition: transform 0.2s ease;
+    }
+
+    details.mobile-toc[open] summary svg.chevron {
+      transform: rotate(180deg);
+    }
+
+    .mobile-toc-nav {
+      border-top: 1px solid #e5e7eb;
+      background-color: rgba(248, 250, 252, 0.7);
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      font-size: 0.875rem;
+    }
+
+    .mobile-toc-link {
+      display: block;
+      padding: 10px 12px;
+      border-radius: 8px;
+      color: #334155;
+      text-decoration: none;
+      transition: background-color 0.16s ease, color 0.16s ease;
+    }
+
+    .mobile-toc-link:hover {
+      background-color: #ffffff;
+      color: #0f172a;
+    }
+
+    .layout-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 32px;
+      align-items: start;
+    }
+
+    .desktop-toc {
+      display: none;
+    }
+
+    .toc-card {
+      background-color: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+    }
+
+    .toc-heading {
+      margin: 0 0 10px;
+      padding: 0 12px;
+      font-size: 0.6875rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #64748b;
+    }
+
+    .toc-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      font-size: 0.875rem;
+    }
+
     .toc-link {
+      display: block;
+      padding: 8px 12px;
+      border-radius: 0 8px 8px 0;
+      border-left: 2px solid transparent;
+      color: #64748b;
+      text-decoration: none;
       transition: color 0.16s ease, background-color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .toc-link:hover {
+      color: #0f172a;
+      background-color: #f8fafc;
     }
 
     .toc-link.active {
@@ -76,21 +195,102 @@
       border-left-color: #0f172a;
     }
 
-    /* Mobile collapsible <details> jump menu styling */
-    details.mobile-toc summary {
-      list-style: none;
+    .content-col {
+      min-width: 0;
     }
 
-    details.mobile-toc summary::-webkit-details-marker {
-      display: none;
+    .page-header {
+      margin-bottom: 32px;
     }
 
-    details.mobile-toc[open] summary svg.chevron {
-      transform: rotate(180deg);
+    .domain-label {
+      margin: 0 0 12px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.025em;
+      color: #64748b;
     }
 
-    /* Subtle hover elevation for equal-weight editorial cards */
+    .page-title {
+      margin: 0 0 20px;
+      font-size: clamp(2rem, 4.2vw, 2.85rem);
+      font-weight: 700;
+      color: #0f172a;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+    }
+
+    .article-card {
+      background-color: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03);
+    }
+
+    .about-section:not(:last-child) {
+      padding-bottom: 32px;
+    }
+
+    .about-section + .about-section {
+      border-top: 1px solid #e5e7eb;
+      padding-top: 32px;
+    }
+
+    .about-section h2 {
+      margin: 0 0 14px;
+      font-size: clamp(1.3rem, 2.4vw, 1.55rem);
+      font-weight: 600;
+      color: #0f172a;
+      letter-spacing: -0.02em;
+      line-height: 1.3;
+    }
+
+    .body-copy {
+      margin: 0;
+      color: #334155;
+      font-size: clamp(0.98rem, 1.4vw, 1.05rem);
+      line-height: 1.72;
+    }
+
+    .body-copy.has-gap {
+      margin-bottom: 20px;
+    }
+
+    .body-copy.has-gap-lg {
+      margin-bottom: 24px;
+    }
+
+    .callout {
+      border-radius: 0 12px 12px 0;
+      background-color: #f8fafc;
+      border-left: 3px solid #0f172a;
+      padding: 16px 20px;
+    }
+
+    .callout p {
+      margin: 0;
+      color: #0f172a;
+      font-size: clamp(0.96rem, 1.4vw, 1.04rem);
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      line-height: 1.625;
+    }
+
+    .help-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
+    }
+
     .help-card {
+      border-radius: 12px;
+      border: 1px solid #e5e7eb;
+      background-color: #fafafa;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
       transition: border-color 0.18s ease, box-shadow 0.18s ease;
     }
 
@@ -98,21 +298,209 @@
       border-color: #cbd5e1;
       box-shadow: 0 6px 20px -6px rgba(15, 23, 42, 0.06);
     }
+
+    .icon-box {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background-color: #ffffff;
+      border: 1px solid #e5e7eb;
+      color: #1e293b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .icon-box svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .help-card p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #334155;
+      line-height: 1.7;
+    }
+
+    .help-card strong {
+      font-weight: 600;
+      color: #0f172a;
+    }
+
+    .inline-link {
+      font-weight: 500;
+      color: #1e293b;
+      text-decoration: underline;
+      text-decoration-color: #cbd5e1;
+      text-underline-offset: 4px;
+      transition: color 0.16s ease, text-decoration-color 0.16s ease;
+    }
+
+    .inline-link:hover {
+      color: #4f46e5;
+      text-decoration-color: #4f46e5;
+    }
+
+    .signoff-card {
+      margin-top: 24px;
+      background-color: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+    }
+
+    .site-footer {
+      flex-shrink: 0;
+      width: 100%;
+      border-top: 1px solid #e5e7eb;
+      background-color: #ffffff;
+    }
+
+    .footer-inner {
+      width: 100%;
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 32px 16px;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .footer-brand {
+      margin: 0 0 4px;
+      font-weight: 600;
+      color: #0f172a;
+      font-size: 0.875rem;
+    }
+
+    .footer-contact {
+      margin: 0;
+      font-size: 0.875rem;
+      color: #64748b;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px 8px;
+    }
+
+    .footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 20px;
+      font-size: 0.875rem;
+    }
+
+    .footer-link {
+      color: #334155;
+      text-decoration: none;
+      text-underline-offset: 4px;
+      transition: color 0.16s ease;
+    }
+
+    .footer-link:hover {
+      color: #4f46e5;
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      font-size: 0.75rem;
+      color: #64748b;
+      text-align: center;
+    }
+
+    .footer-bottom p {
+      margin: 0;
+    }
+
+    @media (min-width: 640px) {
+      main {
+        padding: 56px 24px;
+      }
+
+      .page-header {
+        margin-bottom: 40px;
+      }
+
+      .article-card {
+        padding: 36px;
+      }
+
+      .help-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .help-card {
+        padding: 24px;
+      }
+
+      .signoff-card {
+        padding: 32px;
+      }
+
+      .footer-inner {
+        padding: 40px 24px;
+      }
+
+      .footer-top {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .footer-bottom {
+        text-align: left;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      main {
+        padding: 64px 32px;
+      }
+
+      .mobile-toc-wrap {
+        display: none;
+      }
+
+      .layout-grid {
+        grid-template-columns: 220px minmax(0, 1fr);
+        gap: 48px;
+      }
+
+      .desktop-toc {
+        display: block;
+        position: sticky;
+        top: 40px;
+      }
+
+      .article-card {
+        padding: 40px;
+      }
+
+      .footer-inner {
+        padding: 40px 32px;
+      }
+    }
   </style>
 </head>
-<body class="min-h-screen flex flex-col font-sans antialiased">
+<body>
 
-  <!-- =================================================================
-       MAIN CONTAINER (Headerless Editorial Layout)
-  ================================================================== -->
-  <main class="flex-1 w-full max-w-[1060px] mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-16">
+  <main>
 
-    <!-- Mobile / Tablet Collapsible "Jump to section" Menu (< 1024px) -->
-    <div class="lg:hidden mb-7">
-      <details id="mobile-toc" class="mobile-toc bg-white border border-[#e5e7eb] rounded-xl shadow-[0_1px_2px_rgba(15,23,42,0.03)] overflow-hidden">
-        <summary class="w-full px-4 py-3.5 flex items-center justify-between text-left text-sm font-semibold text-[#0f172a] hover:bg-slate-50 transition-colors cursor-pointer select-none">
-          <span class="flex items-center gap-2.5">
-            <svg class="w-4 h-4 text-[#64748b]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <div class="mobile-toc-wrap">
+      <details id="mobile-toc" class="mobile-toc">
+        <summary>
+          <span class="mobile-toc-label">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <line x1="8" x2="21" y1="6" y2="6"></line>
               <line x1="8" x2="21" y1="12" y2="12"></line>
               <line x1="8" x2="21" y1="18" y2="18"></line>
@@ -122,112 +510,84 @@
             </svg>
             Jump to section
           </span>
-          <svg class="chevron w-4 h-4 text-[#64748b] transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="m6 9 6 6 6-6"></path>
           </svg>
         </summary>
-        <nav aria-label="Mobile Table of Contents" class="border-t border-[#e5e7eb] bg-slate-50/70 p-2 flex flex-col gap-0.5 text-sm">
-          <a href="#who-am-i" class="mobile-toc-link px-3 py-2.5 rounded-lg text-[#334155] hover:bg-white hover:text-[#0f172a] transition-colors">Who am I?</a>
-          <a href="#why-me" class="mobile-toc-link px-3 py-2.5 rounded-lg text-[#334155] hover:bg-white hover:text-[#0f172a] transition-colors">Why me?</a>
-          <a href="#how-can-i-help" class="mobile-toc-link px-3 py-2.5 rounded-lg text-[#334155] hover:bg-white hover:text-[#0f172a] transition-colors">How can I help you?</a>
+        <nav class="mobile-toc-nav" aria-label="Mobile Table of Contents">
+          <a href="#who-am-i" class="mobile-toc-link">Who am I?</a>
+          <a href="#why-me" class="mobile-toc-link">Why me?</a>
+          <a href="#how-can-i-help" class="mobile-toc-link">How can I help you?</a>
         </nav>
       </details>
     </div>
 
-    <!-- Desktop 2-Column Editorial Grid -->
-    <div class="grid grid-cols-1 lg:grid-cols-[220px_minmax(0,1fr)] gap-8 lg:gap-12 items-start">
+    <div class="layout-grid">
 
-      <!-- Left Sticky Table of Contents Sidebar (Desktop >= 1024px) -->
-      <aside id="desktop-toc-sidebar" class="hidden lg:block sticky top-10">
-        <div class="bg-white border border-[#e5e7eb] rounded-2xl p-4 shadow-[0_1px_2px_rgba(15,23,42,0.03)]">
-          <p class="text-[0.6875rem] font-semibold uppercase tracking-wider text-[#64748b] px-3 mb-2.5">
-            On this page
-          </p>
-          <nav aria-label="Table of Contents" class="flex flex-col gap-0.5 text-[0.875rem]">
-            <a href="#who-am-i" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-[#64748b] hover:text-[#0f172a] hover:bg-slate-50">Who am I?</a>
-            <a href="#why-me" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-[#64748b] hover:text-[#0f172a] hover:bg-slate-50">Why me?</a>
-            <a href="#how-can-i-help" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-[#64748b] hover:text-[#0f172a] hover:bg-slate-50">How can I help you?</a>
+      <aside id="desktop-toc-sidebar" class="desktop-toc">
+        <div class="toc-card">
+          <p class="toc-heading">On this page</p>
+          <nav class="toc-nav" aria-label="Table of Contents">
+            <a href="#who-am-i" class="toc-link">Who am I?</a>
+            <a href="#why-me" class="toc-link">Why me?</a>
+            <a href="#how-can-i-help" class="toc-link">How can I help you?</a>
           </nav>
         </div>
       </aside>
 
-      <!-- Right Main Editorial Content Column -->
-      <div class="min-w-0">
+      <div class="content-col">
 
-        <!-- Page Hero Block (Inside Main Content Column, not a navbar) -->
-        <header class="mb-8 sm:mb-10">
-          <p class="text-xs font-medium tracking-wide text-[#64748b] mb-3">
-            heyiamfaiz.com
-          </p>
-
-          <h1 class="font-bold text-[#0f172a] tracking-[-0.03em] leading-[1.12] mb-5" style="font-size: clamp(2rem, 4.2vw, 2.85rem);">
-            About Me
-          </h1>
+        <header class="page-header">
+          <p class="domain-label">heyiamfaiz.com</p>
+          <h1 class="page-title">About Me</h1>
         </header>
 
-        <!-- Main Editorial Article Surface -->
-        <article class="bg-white border border-[#e5e7eb] rounded-2xl p-6 sm:p-9 lg:p-10 shadow-[0_1px_3px_rgba(15,23,42,0.03)] divide-y divide-[#e5e7eb]">
+        <article class="article-card">
 
-          <!-- Section 1: Who am I? -->
-          <section id="who-am-i" class="about-section pb-8">
-            <h2 class="font-semibold text-[#0f172a] tracking-[-0.02em] leading-snug mb-3.5" style="font-size: clamp(1.3rem, 2.4vw, 1.55rem);">
-              Who am I? 🤓
-            </h2>
-            <p class="text-[#334155] leading-[1.72]" style="font-size: clamp(0.98rem, 1.4vw, 1.05rem);">
+          <section id="who-am-i" class="about-section">
+            <h2>Who am I? 🤓</h2>
+            <p class="body-copy">
               Hey 👋 I’m Faiz, a Digital Strategist based in Delhi 🇮🇳. I’ve been working as a solopreneur since 2021, and I’m here to simplify D2C marketing.
             </p>
           </section>
 
-          <!-- Section 2: Why me? -->
-          <section id="why-me" class="about-section py-8">
-            <h2 class="font-semibold text-[#0f172a] tracking-[-0.02em] leading-snug mb-3.5" style="font-size: clamp(1.3rem, 2.4vw, 1.55rem);">
-              Why me? 🤔
-            </h2>
-            <p class="text-[#334155] leading-[1.72] mb-5" style="font-size: clamp(0.98rem, 1.4vw, 1.05rem);">
+          <section id="why-me" class="about-section">
+            <h2>Why me? 🤔</h2>
+            <p class="body-copy has-gap">
               The online world is moving so fast that old-school marketing doesn’t work anymore. You have to keep learning, testing, and adapting just to stay relevant. That’s where I come in. As a Digital Strategist, I’ll handle the messy marketing stuff and help you figure out what actually matters for your business.
             </p>
-
-            <!-- Subtle editorial left-border callout strip -->
-            <div class="rounded-r-xl bg-slate-50 border-l-[3px] border-[#0f172a] px-5 py-4">
-              <p class="text-[#0f172a] font-medium tracking-[-0.01em] leading-relaxed" style="font-size: clamp(0.96rem, 1.4vw, 1.04rem);">
-                No fluff. No jargon. No outdated tactics. 📈
-              </p>
+            <div class="callout">
+              <p>No fluff. No jargon. No outdated tactics. 📈</p>
             </div>
           </section>
 
-          <!-- Section 3: How can I help you? -->
-          <section id="how-can-i-help" class="about-section pt-8">
-            <h2 class="font-semibold text-[#0f172a] tracking-[-0.02em] leading-snug mb-3.5" style="font-size: clamp(1.3rem, 2.4vw, 1.55rem);">
-              How can I help you? 🔎
-            </h2>
-            <p class="text-[#334155] leading-[1.72] mb-6" style="font-size: clamp(0.98rem, 1.4vw, 1.05rem);">
+          <section id="how-can-i-help" class="about-section">
+            <h2>How can I help you? 🔎</h2>
+            <p class="body-copy has-gap-lg">
               There are two ways I can help you: through my services and content.
             </p>
 
-            <!-- Equal-weight 2-column card grid (1fr 1fr on >=640px) -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <!-- Card 1: Services -->
-              <div class="help-card rounded-xl border border-[#e5e7eb] bg-[#fafafa] p-5 sm:p-6 flex flex-col gap-3.5">
-                <div class="w-9 h-9 rounded-lg bg-white border border-[#e5e7eb] text-[#1e293b] flex items-center justify-center shrink-0" aria-hidden="true">
-                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <div class="help-grid">
+              <div class="help-card">
+                <div class="icon-box" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"></path>
                     <circle cx="7.5" cy="7.5" r=".5" fill="currentColor"></circle>
                   </svg>
                 </div>
-                <p class="text-[0.95rem] text-[#334155] leading-[1.7]">
-                  <strong class="font-semibold text-[#0f172a]">Services:</strong> If you want to start or fix your D2C journey, you can avail <a href="https://heyiamfaiz.com" class="font-medium text-[#1e293b] underline decoration-slate-300 underline-offset-4 hover:text-[#4f46e5] hover:decoration-[#4f46e5] transition-colors">My services</a>, so I will help you in your journey with my online marketing experience.
+                <p>
+                  <strong>Services:</strong> If you want to start or fix your D2C journey, you can avail <a href="https://heyiamfaiz.com" class="inline-link">My services</a>, so I will help you in your journey with my online marketing experience.
                 </p>
               </div>
 
-              <!-- Card 2: Content -->
-              <div class="help-card rounded-xl border border-[#e5e7eb] bg-[#fafafa] p-5 sm:p-6 flex flex-col gap-3.5">
-                <div class="w-9 h-9 rounded-lg bg-white border border-[#e5e7eb] text-[#1e293b] flex items-center justify-center shrink-0" aria-hidden="true">
-                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <div class="help-card">
+                <div class="icon-box" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <polygon points="6 3 20 12 6 21 6 3"></polygon>
                   </svg>
                 </div>
-                <p class="text-[0.95rem] text-[#334155] leading-[1.7]">
-                  <strong class="font-semibold text-[#0f172a]">Content:</strong> Think of me as your daily source for updates, trends, and insights on online marketing with No fluff. No jargon. Everything is delivered in a fully simplified way on <a href="https://youtube.com/@heyiamfaiz" target="_blank" rel="noopener noreferrer" class="font-medium text-[#1e293b] underline decoration-slate-300 underline-offset-4 hover:text-[#4f46e5] hover:decoration-[#4f46e5] transition-colors">YouTube</a>.
+                <p>
+                  <strong>Content:</strong> Think of me as your daily source for updates, trends, and insights on online marketing with No fluff. No jargon. Everything is delivered in a fully simplified way on <a href="https://youtube.com/@heyiamfaiz" target="_blank" rel="noopener noreferrer" class="inline-link">YouTube</a>.
                 </p>
               </div>
             </div>
@@ -235,9 +595,8 @@
 
         </article>
 
-        <!-- Closing Sign-Off Card -->
-        <div class="mt-6 bg-white border border-[#e5e7eb] rounded-2xl p-6 sm:p-8 shadow-[0_1px_2px_rgba(15,23,42,0.03)]">
-          <p class="text-[#334155] leading-[1.72]" style="font-size: clamp(0.98rem, 1.4vw, 1.05rem);">
+        <div class="signoff-card">
+          <p class="body-copy">
             Now you know about me, I hope you stay in the loop with me. Thanks for reading. See you soon, until then, peace out! ☮️✌️
           </p>
         </div>
@@ -246,16 +605,80 @@
     </div>
   </main>
 
-  <!-- =================================================================
-       FOOTER (Matching Homepage)
-  ================================================================== -->
-  <footer class="border-t border-[#e5e7eb] bg-white mt-auto">
-    <div class="w-full max-w-[1060px] mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-6 pb-6 border-b border-[#e5e7eb]">
-        <!-- Brand & Contact -->
-        <div class="space-y-1">
-          <p class="font-semibold text-[#0f172a] text-sm">Faiz, Digital Strategist</p>
-          <p class="text-sm text-[#64748b] flex flex-wrap items-center gap-x-2 gap-y-1">
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <p class="footer-brand">Faiz, Digital Strategist</p>
+          <p class="footer-contact">
             <span>@heyiamfaiz</span>
             <span aria-hidden="true">&middot;</span>
-            <a href="mailto:contact@heyiamfaiz.com" class="text-[#33
+            <a href="mailto:contact@heyiamfaiz.com" class="footer-link">contact@heyiamfaiz.com</a>
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="https://heyiamfaiz.com" class="footer-link">Home</a>
+          <a href="https://heyiamfaiz.com/privacy-policy.html" class="footer-link">Privacy Policy</a>
+          <a href="https://heyiamfaiz.com/terms-and-conditions.html" class="footer-link">Terms &amp; Conditions</a>
+          <a href="https://heyiamfaiz.com/refund-policy.html" class="footer-link">Refund Policy</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Made with ❤ by Faiz &copy; Mohd Faiz</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var mobileDetails = document.getElementById('mobile-toc');
+      var mobileLinks = document.querySelectorAll('.mobile-toc-link');
+
+      if (mobileDetails && mobileLinks.length) {
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileDetails.removeAttribute('open');
+          });
+        });
+      }
+
+      var sections = document.querySelectorAll('section.about-section[id]');
+      var desktopLinks = document.querySelectorAll('#desktop-toc-sidebar .toc-link');
+
+      function setActiveLink(id) {
+        desktopLinks.forEach(function (link) {
+          if (link.getAttribute('href') === '#' + id) {
+            link.classList.add('active');
+          } else {
+            link.classList.remove('active');
+          }
+        });
+      }
+
+      if ('IntersectionObserver' in window && sections.length && desktopLinks.length) {
+        setActiveLink(sections[0].id);
+
+        var observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                setActiveLink(entry.target.id);
+              }
+            });
+          },
+          {
+            rootMargin: '-18% 0px -68% 0px',
+            threshold: 0
+          }
+        );
+
+        sections.forEach(function (sec) {
+          observer.observe(sec);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
