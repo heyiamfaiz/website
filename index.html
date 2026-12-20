@@ -3,8 +3,39 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Faiz, Digital Strategist — D2C &amp; E-Commerce Growth | heyiamfaiz.com</title>
-  <meta name="description" content="No fluff. No agency jargon. E-commerce stores and 1-on-1 D2C consulting built for how Gen Y & Z actually scroll, check trust, and buy in India." />
+  <meta name="description" content="Turn your idea into a D2C brand in two weeks with a custom e-commerce website and simplified online marketing">
+  <meta name="author" content="Faiz, Digital Strategist">
+  <meta name="robots" content="index, follow">
+  <title>Faiz, Digital Strategist | @heyiamfaiz</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="logo.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Faiz",
+  "jobTitle": "Digital Strategist",
+  "description": "Turn your idea into a D2C brand in two weeks with a custom e-commerce website and simplified online marketing",
+  "url": "https://heyiamfaiz.com/",
+  "image": "https://heyiamfaiz.com/logo.jpg",
+  "sameAs": [
+    "https://www.youtube.com/@heyiamfaiz",
+    "https://www.instagram.com/heyiamfaiz"
+  ],
+  "knowsAbout": [
+    "Digital Marketing",
+    "online marketing",
+    "Meta Ads",
+    "WhatsApp API",
+    "Online Marketing Strategy",
+    "Content Marketing",
+    "WooCommerce"
+  ],
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Self-employed"
+  }
+}
+  </script>
 
   <!-- Google Fonts: Space Grotesk (Headings), Inter (Body), JetBrains Mono (Tags/Metrics) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -279,12 +310,6 @@
       gap: 18px;
     }
 
-    .grid-4 {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-    }
-
     @media (min-width: 720px) {
       .grid-2 {
         grid-template-columns: repeat(2, 1fr);
@@ -293,144 +318,6 @@
       .grid-3 {
         grid-template-columns: repeat(3, 1fr);
         gap: 20px;
-      }
-      .grid-4 {
-        grid-template-columns: repeat(4, 1fr);
-        gap: 16px;
-      }
-    }
-
-    /* =====================================================================
-       STICKY SLIM TOP NAVBAR
-    ===================================================================== */
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background-color: rgba(250, 249, 246, 0.9);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 64px;
-      gap: 16px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      line-height: 1.1;
-    }
-
-    .brand-mark {
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
-      background-color: var(--ink);
-      color: var(--lime);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-family: var(--font-mono);
-      font-weight: 600;
-      font-size: 0.92rem;
-      flex-shrink: 0;
-    }
-
-    .brand-text strong {
-      font-family: var(--font-head);
-      font-size: 0.98rem;
-      font-weight: 700;
-      display: block;
-      letter-spacing: -0.02em;
-    }
-
-    .brand-text span {
-      font-family: var(--font-mono);
-      font-size: 0.68rem;
-      color: var(--muted);
-    }
-
-    .nav-links {
-      display: none;
-      align-items: center;
-      gap: 22px;
-    }
-
-    .nav-links a {
-      font-size: 0.88rem;
-      font-weight: 500;
-      color: var(--muted);
-      transition: color 0.15s ease;
-    }
-
-    .nav-links a:hover {
-      color: var(--ink);
-    }
-
-    .nav-right {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .nav-cta-desktop {
-      display: none;
-    }
-
-    .menu-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 40px;
-      height: 40px;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--ink);
-      cursor: pointer;
-    }
-
-    .mobile-menu {
-      display: none;
-      border-top: 1px solid var(--border);
-      background-color: var(--bg);
-      padding: 14px 18px 22px;
-    }
-
-    .mobile-menu.open {
-      display: block;
-    }
-
-    .mobile-menu a.m-link {
-      display: block;
-      padding: 11px 4px;
-      font-size: 0.96rem;
-      font-weight: 500;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .mobile-menu a.m-link:last-of-type {
-      border-bottom: none;
-      margin-bottom: 14px;
-    }
-
-    @media (min-width: 880px) {
-      .nav-links {
-        display: flex;
-      }
-      .nav-cta-desktop {
-        display: inline-flex;
-      }
-      .menu-btn,
-      .mobile-menu {
-        display: none !important;
       }
     }
 
@@ -581,133 +468,6 @@
       50% { transform: translateY(4px); }
     }
 
-    .hero-proof-strip {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .hero-proof-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 7px 13px;
-      border-radius: 999px;
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow-xs);
-      font-family: var(--font-mono);
-      font-size: 0.76rem;
-      color: var(--muted);
-    }
-
-    .hero-proof-item::before {
-      content: '';
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background-color: var(--accent);
-      flex-shrink: 0;
-    }
-
-    .hero-proof-item strong {
-      color: var(--ink);
-      font-weight: 600;
-    }
-
-    .hc-footer {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: #9A9891;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      padding-top: 12px;
-      border-top: 1px solid rgba(255, 255, 255, 0.1);
-    }
-
-    /* 4-card proof strip */
-    .stat-card {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 18px 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .stat-num {
-      font-family: var(--font-mono);
-      font-size: clamp(1.25rem, 2.2vw, 1.55rem);
-      font-weight: 600;
-      color: var(--accent);
-      letter-spacing: -0.02em;
-      line-height: 1.15;
-    }
-
-    .stat-label {
-      font-size: 0.82rem;
-      color: var(--muted);
-      line-height: 1.4;
-    }
-
-    /* =====================================================================
-       2. INTERACTIVE AUDIENCE LENS (#audience)
-    ===================================================================== */
-    .pill-tabs {
-      display: inline-flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      padding: 5px;
-      background-color: var(--surface-warm);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      margin-bottom: 24px;
-    }
-
-    .pill-tab {
-      border: none;
-      background: transparent;
-      color: var(--muted);
-      font-size: 0.86rem;
-      font-weight: 600;
-      padding: 9px 15px;
-      border-radius: 8px;
-      cursor: pointer;
-      transition: all 0.16s ease;
-    }
-
-    .pill-tab:hover {
-      color: var(--ink);
-    }
-
-    .pill-tab.active {
-      background-color: var(--ink);
-      color: #FFFFFF;
-    }
-
-    .audience-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
-      animation: fadeUp 0.22s ease;
-    }
-
-    @media (min-width: 720px) {
-      .audience-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 20px;
-      }
-    }
-
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(6px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
     .insight-tag {
       font-family: var(--font-mono);
       font-size: 0.72rem;
@@ -722,30 +482,13 @@
       margin-bottom: 12px;
     }
 
-    .insight-card h3 {
-      font-size: 1.12rem;
-      font-weight: 700;
-      margin-bottom: 8px;
-    }
-
-    .insight-card p {
-      font-size: 0.92rem;
-      color: var(--muted);
-      line-height: 1.58;
-    }
-
     /* =====================================================================
-       3. TWO CLEAR SERVICE OFFERS (#offers)
+       2. TWO CLEAR SERVICE OFFERS (#offers)
     ===================================================================== */
     .offer-card {
       display: flex;
       flex-direction: column;
       padding: 28px;
-    }
-
-    .offer-card.highlight {
-      border-color: var(--accent);
-      box-shadow: 0 10px 28px rgba(15, 76, 58, 0.08);
     }
 
     .offer-top-row {
@@ -822,334 +565,8 @@
       margin-top: 3px;
     }
 
-    .offer-meta-note {
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      color: var(--muted);
-      padding: 10px 12px;
-      border-radius: 8px;
-      background-color: var(--bg);
-      border: 1px solid var(--border);
-      margin-bottom: 18px;
-    }
-
     /* =====================================================================
-       4. INTERACTIVE 2027 TOOLS LAB (#tools)
-    ===================================================================== */
-    .tool-panel {
-      display: none;
-      animation: fadeUp 0.22s ease;
-    }
-
-    .tool-panel.active {
-      display: block;
-    }
-
-    .calc-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 24px;
-    }
-
-    @media (min-width: 820px) {
-      .calc-grid {
-        grid-template-columns: 1.05fr 0.95fr;
-        gap: 32px;
-        align-items: start;
-      }
-    }
-
-    .slider-row {
-      margin-bottom: 20px;
-    }
-
-    .slider-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 8px;
-      gap: 8px;
-    }
-
-    .slider-head label {
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--ink);
-    }
-
-    .slider-val {
-      font-family: var(--font-mono);
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: var(--accent);
-      background-color: var(--accent-soft);
-      padding: 2px 9px;
-      border-radius: 6px;
-    }
-
-    input[type="range"] {
-      width: 100%;
-      accent-color: var(--accent);
-      cursor: pointer;
-      height: 6px;
-    }
-
-    .calc-results {
-      background-color: var(--surface-warm);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .calc-stat {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 12px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .calc-stat:last-of-type {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-
-    .calc-stat-label {
-      font-size: 0.86rem;
-      color: var(--muted);
-    }
-
-    .calc-stat-num {
-      font-family: var(--font-mono);
-      font-size: 1.15rem;
-      font-weight: 600;
-      color: var(--ink);
-    }
-
-    .calc-stat-num.burn {
-      font-size: 1.55rem;
-      color: var(--danger);
-    }
-
-    .calc-stat-num.save {
-      color: var(--accent);
-    }
-
-    .calc-note {
-      font-size: 0.78rem;
-      color: var(--muted);
-      line-height: 1.5;
-    }
-
-    /* DPDP Checkout Preview */
-    .dpdp-switch-wrap {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 20px;
-    }
-
-    .checkout-mock {
-      border-radius: var(--radius-md);
-      padding: 22px;
-      border: 1.5px solid var(--border);
-      background-color: var(--surface);
-      transition: border-color 0.2s ease, background-color 0.2s ease;
-      max-width: 620px;
-    }
-
-    .checkout-mock.risky {
-      border-color: var(--danger-border);
-      background-color: var(--danger-bg);
-    }
-
-    .checkout-mock.compliant {
-      border-color: var(--accent);
-      background-color: var(--accent-soft);
-    }
-
-    .checkout-status-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 14px;
-    }
-
-    .status-chip {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 600;
-      padding: 4px 10px;
-      border-radius: 999px;
-    }
-
-    .status-chip.risky {
-      background-color: #FEE4E2;
-      color: var(--danger);
-    }
-
-    .status-chip.compliant {
-      background-color: var(--lime);
-      color: var(--lime-ink);
-    }
-
-    .mock-chk-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      padding: 12px 14px;
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      margin-bottom: 10px;
-      font-size: 0.88rem;
-      line-height: 1.45;
-    }
-
-    .mock-chk-row input {
-      margin-top: 3px;
-      width: 17px;
-      height: 17px;
-      flex-shrink: 0;
-    }
-
-    .pixel-banner-mock {
-      margin-top: 12px;
-      padding: 10px 14px;
-      border-radius: var(--radius-sm);
-      background-color: var(--ink);
-      color: #FFFFFF;
-      font-size: 0.8rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .checkout-explain {
-      margin-top: 14px;
-      font-size: 0.88rem;
-      font-weight: 500;
-      line-height: 1.5;
-    }
-
-    /* AI Shopping Readiness Cards */
-    .ai-col {
-      border-radius: var(--radius-md);
-      padding: 22px;
-      border: 1px solid var(--border);
-    }
-
-    .ai-col.hype {
-      background-color: var(--surface-warm);
-    }
-
-    .ai-col.real {
-      background-color: var(--accent-soft);
-      border-color: rgba(15, 76, 58, 0.25);
-    }
-
-    .ai-col h3 {
-      font-size: 1.12rem;
-      margin-bottom: 14px;
-    }
-
-    .ai-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .ai-list li {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      font-size: 0.9rem;
-      line-height: 1.5;
-    }
-
-    /* =====================================================================
-       5. ZERO-TRAP STANDARD (#terms)
-    ===================================================================== */
-    .terms-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
-    }
-
-    @media (min-width: 640px) {
-      .terms-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    @media (min-width: 960px) {
-      .terms-grid {
-        grid-template-columns: repeat(5, 1fr);
-      }
-    }
-
-    .term-item {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 20px 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .term-num {
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      font-weight: 600;
-      color: var(--accent);
-      background-color: var(--lime);
-      color: var(--lime-ink);
-      align-self: flex-start;
-      padding: 2px 8px;
-      border-radius: 6px;
-    }
-
-    .term-item h3 {
-      font-size: 0.98rem;
-      font-weight: 700;
-    }
-
-    .term-item p {
-      font-size: 0.85rem;
-      color: var(--muted);
-      line-height: 1.5;
-    }
-
-    .honesty-strip {
-      margin-top: 20px;
-      padding: 14px 18px;
-      border-radius: var(--radius-sm);
-      background-color: var(--surface-warm);
-      border: 1px solid var(--border);
-      font-size: 0.88rem;
-      color: var(--ink);
-      text-align: center;
-    }
-
-    .honesty-strip a {
-      color: var(--accent);
-      font-weight: 600;
-      text-decoration: underline;
-    }
-
-    /* =====================================================================
-       6. DARK FOUNDER & SAMPLE BUILDS BLOCK (#about)
+       3. DARK YOUTUBE BLOCK (#about)
     ===================================================================== */
     .dark-block {
       background-color: var(--ink);
@@ -1164,20 +581,6 @@
       }
     }
 
-    .dark-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 32px;
-      align-items: start;
-    }
-
-    @media (min-width: 860px) {
-      .dark-grid {
-        grid-template-columns: 1.05fr 0.95fr;
-        gap: 48px;
-      }
-    }
-
     .dark-block h2,
     .dark-block h3 {
       color: #FFFFFF;
@@ -1189,242 +592,8 @@
       line-height: 1.62;
     }
 
-    .hours-box {
-      margin-top: 20px;
-      padding: 14px 16px;
-      border-radius: var(--radius-sm);
-      background-color: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      color: #E6E4DD;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .sample-card {
-      display: block;
-      padding: 18px;
-      border-radius: var(--radius-md);
-      background-color: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      margin-bottom: 12px;
-      transition: border-color 0.18s ease, background-color 0.18s ease;
-    }
-
-    .sample-card:hover {
-      border-color: var(--lime);
-      background-color: rgba(255, 255, 255, 0.08);
-    }
-
-    .sample-card-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 6px;
-    }
-
-    .sample-card h4 {
-      font-size: 0.98rem;
-      color: #FFFFFF;
-      margin-bottom: 4px;
-    }
-
-    .sample-card p {
-      font-size: 0.84rem;
-      color: #B8B6AF;
-    }
-
     /* =====================================================================
-       7. INTERACTIVE 3-QUESTION FIT CHECK (#fit-check)
-    ===================================================================== */
-    .fit-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 24px;
-      align-items: start;
-    }
-
-    @media (min-width: 880px) {
-      .fit-grid {
-        grid-template-columns: 1.12fr 0.88fr;
-        gap: 28px;
-      }
-    }
-
-    .q-block {
-      margin-bottom: 22px;
-    }
-
-    .q-block:last-child {
-      margin-bottom: 0;
-    }
-
-    .q-title {
-      display: block;
-      font-family: var(--font-head);
-      font-size: 0.96rem;
-      font-weight: 700;
-      margin-bottom: 10px;
-      color: var(--ink);
-    }
-
-    .opt-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .opt-btn {
-      padding: 10px 14px;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border-strong);
-      background-color: var(--surface);
-      color: var(--ink);
-      font-size: 0.86rem;
-      font-weight: 500;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-
-    .opt-btn:hover {
-      border-color: var(--ink);
-    }
-
-    .opt-btn.active {
-      background-color: var(--ink);
-      border-color: var(--ink);
-      color: var(--lime);
-      font-weight: 600;
-    }
-
-    .rec-card {
-      background-color: var(--surface-warm);
-      border: 1.5px solid var(--accent);
-      border-radius: var(--radius-lg);
-      padding: 24px;
-    }
-
-    .rec-title {
-      font-size: 1.28rem;
-      font-weight: 700;
-      margin: 10px 0 12px;
-    }
-
-    .rec-bullets {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      margin-bottom: 20px;
-    }
-
-    .rec-bullets li {
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
-      font-size: 0.89rem;
-      color: var(--ink);
-      line-height: 1.48;
-    }
-
-    .rec-bullets svg {
-      color: var(--accent);
-      flex-shrink: 0;
-      margin-top: 3px;
-    }
-
-    .rec-actions {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin-bottom: 16px;
-    }
-
-    .direct-form-toggle {
-      width: 100%;
-      background: transparent;
-      border: 1px dashed var(--border-strong);
-      border-radius: var(--radius-sm);
-      padding: 10px 14px;
-      font-size: 0.84rem;
-      font-weight: 600;
-      color: var(--muted);
-      cursor: pointer;
-      transition: border-color 0.15s ease, color 0.15s ease;
-    }
-
-    .direct-form-toggle:hover {
-      border-color: var(--ink);
-      color: var(--ink);
-    }
-
-    .direct-form-wrap {
-      display: none;
-      margin-top: 16px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-    }
-
-    .direct-form-wrap.open {
-      display: block;
-      animation: fadeUp 0.2s ease;
-    }
-
-    .field {
-      margin-bottom: 12px;
-    }
-
-    .field label {
-      display: block;
-      font-size: 0.82rem;
-      font-weight: 600;
-      margin-bottom: 4px;
-    }
-
-    .text-input {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid var(--border-strong);
-      border-radius: 8px;
-      background-color: var(--surface);
-      color: var(--ink);
-      font-size: 0.9rem;
-    }
-
-    .text-input:focus {
-      outline: none;
-      border-color: var(--accent);
-      box-shadow: 0 0 0 3px rgba(15, 76, 58, 0.12);
-    }
-
-    .form-msg {
-      display: none;
-      margin-top: 12px;
-      padding: 12px;
-      border-radius: 8px;
-      font-size: 0.84rem;
-      line-height: 1.5;
-    }
-
-    .form-msg.error {
-      display: block;
-      background-color: var(--danger-bg);
-      border: 1px solid var(--danger-border);
-      color: var(--danger);
-    }
-
-    .form-msg.ok {
-      display: block;
-      background-color: var(--accent-soft);
-      border: 1px solid var(--accent);
-      color: var(--accent);
-    }
-
-    /* =====================================================================
-       8. FOOTER
+       4. FOOTER
     ===================================================================== */
     .site-footer {
       border-top: 1px solid var(--border);
@@ -1553,7 +722,7 @@
               </li>
               <li>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                100% ownership after final payment.
+                100% ownership after final payment
               </li>
             </ul>
 
@@ -1566,7 +735,7 @@
           <div class="card card-hover offer-card">
             <div class="offer-top-row">
               <span class="offer-code">02 &middot; CONSULTING</span>
-              <span class="lime-badge">Per Month</span>
+              <span class="lime-badge">Per month</span>
             </div>
             <h3>Marketing Roadmap</h3>
             <p class="offer-summary">
@@ -1593,7 +762,7 @@
               </li>
               <li>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                Tailored for your brand.
+                Tailored for your brand
               </li>
             </ul>
 
@@ -1613,7 +782,7 @@
         <div class="section-head">
           <span class="section-kicker">Service Experience</span>
           <h2 class="section-title">How Working Together Feels</h2>
-          <p class="section-lead">Whether it’s a store build or a consulting sprint Just direct execution built around your brand.</p>
+          <p class="section-lead">Whether it’s a store build or a consulting sprint, it’s just direct execution built around your brand.</p>
         </div>
 
         <div class="grid-3">
@@ -1629,13 +798,13 @@
             <span class="insight-tag">02</span>
             <h3 style="font-size: 1.18rem; margin-bottom: 8px;">End-to-End Assistance</h3>
             <p style="font-size: 0.92rem; color: var(--muted); line-height: 1.58;">
-              From launching your online store, payment gateway, and courier setup to marketing strategy you don’t need to deal with the messy stuff alone I’ll handle It.
+              From launching your online store, payment gateway, and courier setup to marketing strategy, you don’t need to deal with the messy stuff alone. I’ll handle it.
             </p>
           </div>
 
           <div class="card card-hover">
             <span class="insight-tag">03</span>
-            <h3 style="font-size: 1.18rem; margin-bottom: 8px;">Tailor Made for You</h3>
+            <h3 style="font-size: 1.18rem; margin-bottom: 8px;">Tailor-Made for You</h3>
             <p style="font-size: 0.92rem; color: var(--muted); line-height: 1.58;">
               Every D2C brand has a different product, buyer, and budget. Your e-commerce setup and growth roadmap are built strictly around your goals.
             </p>
@@ -1651,13 +820,13 @@
       <div class="container">
         <div class="dark-block">
           <div style="max-width: 720px;">
-            <span class="lime-badge" style="margin-bottom: 14px;">More..</span>
+            <span class="lime-badge" style="margin-bottom: 14px;">More...</span>
             <h2 style="font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: 14px;">Subscribe on YouTube</h2>
             <p class="dark-muted" style="margin-bottom: 14px;">
               The online world is moving so fast that old-school marketing doesn’t work anymore.
             </p>
             <p class="dark-muted" style="margin-bottom: 22px;">
-              So I started YouTube channel Here, I simplify online marketing by giving you updates, trends, and insights. No fluff. No jargon. Probably the last marketing channel you’ll ever need.
+              So I started a YouTube channel. Here, I simplify online marketing by giving you updates, trends, and insights. No fluff. No jargon. Probably the last marketing channel you’ll ever need.
             </p>
 
             <a href="https://www.youtube.com/@HeyiamFaiz" target="_blank" rel="noopener noreferrer" class="btn btn-lime btn-sm">
@@ -1692,7 +861,7 @@
           <a href="https://heyiamfaiz.com/refund-policy.html" target="_blank" rel="noopener noreferrer">Refund Policy</a>
         </div>
       </div>
-
+  <script src="tag.js"></script>
       <div class="footer-bottom">
         Made with ❤ by Faiz &copy; Mohd Faiz
       </div>
