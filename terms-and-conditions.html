@@ -1,74 +1,253 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Terms &amp; Conditions — Faiz, Digital Strategist | heyiamfaiz.com</title>
   <meta name="description" content="Terms & Conditions for heyiamfaiz.com — how we work, what you receive, payment terms under the MSMED Act, hosting options, and legal protections." />
+  <meta name="author" content="Faiz, Digital Strategist" />
+  <meta name="robots" content="index, follow" />
+  <script src="tag.js"></script>
+  <link rel="icon" type="image/png" sizes="32x32" href="logo.png" />
 
-  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <!-- Google Fonts: Plus Jakarta Sans (700, 800) & Inter (400–700) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'sans-serif'],
-            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
-          },
-          colors: {
-            brand: {
-              DEFAULT: '#0F4C3A',
-              hover: '#0B3A2C',
-              soft: '#ECF5F1',
-              border: '#CDE2D9',
-            }
-          }
-        }
-      }
-    };
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
 
   <style>
     /* =====================================================================
-       BASE TYPOGRAPHY & ACCESSIBILITY
+       DESIGN TOKENS & RESET
     ===================================================================== */
+    :root {
+      --bg: #FAF9F6;
+      --surface: #FFFFFF;
+      --ink: #0F172A;
+      --body: #1E293B;
+      --slate-700: #334155;
+      --slate-600: #475569;
+      --slate-500: #64748B;
+      --slate-400: #94A3B8;
+      --slate-300: #CBD5E1;
+      --slate-200: #E2E8F0;
+      --slate-100: #F1F5F9;
+      --slate-50: #F8FAFC;
+
+      --brand: #0F4C3A;
+      --brand-hover: #0B3A2C;
+      --brand-soft: #ECF5F1;
+      --brand-border: #CDE2D9;
+
+      --lime: #D9F99D;
+      --lime-ink: #020617;
+
+      --amber-bg: #FFFBEB;
+      --amber-border: #FCD34D;
+      --amber-icon-bg: #FEF3C7;
+      --amber-ink: #451A03;
+      --amber-icon: #92400E;
+
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-display: 'Plus Jakarta Sans', 'Inter', sans-serif;
+
+      --shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.1), 0 2px 4px -2px rgba(15, 23, 42, 0.1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
     html {
       font-size: 16px;
-      scroll-padding-top: 88px;
+      scroll-behavior: smooth;
+      scroll-padding-top: 24px;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
     }
 
     body {
-      background-color: #FAF9F6;
-      color: #1E293B;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background-color: var(--bg);
+      color: var(--body);
+      font-family: var(--font-sans);
       line-height: 1.7;
-      overflow-x: hidden;
+      overflow-x: clip;
     }
 
-    /* Active Table of Contents Link Highlight */
-    .toc-link {
-      position: relative;
-      transition: all 0.16s ease;
+    a {
+      color: inherit;
     }
 
-    .toc-link.active {
-      color: #0F4C3A;
+    .text-link {
+      font-weight: 500;
+      color: var(--brand);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      transition: color 0.15s ease;
+    }
+
+    .text-link:hover {
+      color: var(--brand-hover);
+    }
+
+    /* =====================================================================
+       LAYOUT CONTAINER & HERO
+    ===================================================================== */
+    .main-container {
+      flex: 1;
+      width: 100%;
+      max-width: 1152px;
+      margin: 0 auto;
+      padding: 32px 16px;
+    }
+
+    @media (min-width: 640px) {
+      .main-container {
+        padding: 48px 24px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .main-container {
+        padding: 56px 32px;
+      }
+    }
+
+    .hero-band {
+      max-width: 768px;
+      margin-bottom: 32px;
+    }
+
+    @media (min-width: 640px) {
+      .hero-band {
+        margin-bottom: 48px;
+      }
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background-color: var(--brand-soft);
+      border: 1px solid var(--brand-border);
+      color: var(--brand);
+      font-size: 0.75rem;
       font-weight: 600;
-      background-color: #ECF5F1;
-      border-left-color: #0F4C3A;
+      letter-spacing: 0.025em;
+      margin-bottom: 16px;
     }
 
-    /* Smooth accordion transition for mobile TOC */
+    .hero-badge-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--brand);
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: 1.875rem;
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .hero-title {
+        font-size: 2.25rem;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-title {
+        font-size: 2.75rem;
+      }
+    }
+
+    .hero-intro {
+      font-size: 1rem;
+      color: var(--slate-600);
+      line-height: 1.625;
+    }
+
+    @media (min-width: 640px) {
+      .hero-intro {
+        font-size: 1.0625rem;
+      }
+    }
+
+    /* =====================================================================
+       MOBILE COLLAPSIBLE TABLE OF CONTENTS (< 1024px)
+    ===================================================================== */
+    .mobile-toc {
+      margin-bottom: 24px;
+      background-color: var(--surface);
+      border: 1px solid var(--slate-200);
+      border-radius: 12px;
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+
+    @media (min-width: 1024px) {
+      .mobile-toc {
+        display: none;
+      }
+    }
+
+    .mobile-toc-btn {
+      width: 100%;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-align: left;
+      font-family: inherit;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--ink);
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+
+    .mobile-toc-btn:hover {
+      background-color: var(--slate-50);
+    }
+
+    .mobile-toc-label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .mobile-toc-label svg {
+      width: 16px;
+      height: 16px;
+      color: var(--brand);
+    }
+
+    .mobile-toc-chevron {
+      width: 16px;
+      height: 16px;
+      color: var(--slate-500);
+      transition: transform 0.2s ease;
+    }
+
     .mobile-toc-panel {
       max-height: 0;
       overflow: hidden;
+      border-top: 1px solid var(--slate-100);
+      background-color: rgba(248, 250, 252, 0.5);
       transition: max-height 0.25s ease-out;
     }
 
@@ -77,239 +256,692 @@
       transition: max-height 0.3s ease-in;
     }
 
-    /* Subtle hover lift for cards */
+    .mobile-toc-nav {
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      font-size: 0.875rem;
+    }
+
+    .mobile-toc-link {
+      padding: 8px 12px;
+      border-radius: 8px;
+      color: var(--slate-700);
+      text-decoration: none;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .mobile-toc-link:hover {
+      background-color: var(--surface);
+      color: var(--brand);
+    }
+
+    /* =====================================================================
+       DESKTOP 2-COLUMN EDITORIAL GRID (>= 1024px)
+    ===================================================================== */
+    .editorial-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    @media (min-width: 1024px) {
+      .editorial-grid {
+        grid-template-columns: 260px minmax(0, 1fr);
+        gap: 48px;
+      }
+    }
+
+    .desktop-toc {
+      display: none;
+    }
+
+    @media (min-width: 1024px) {
+      .desktop-toc {
+        display: block;
+        position: sticky;
+        top: 32px;
+      }
+    }
+
+    .toc-card {
+      background-color: var(--surface);
+      border: 1px solid rgba(226, 232, 240, 0.9);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .toc-heading {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--slate-400);
+      padding: 0 12px;
+      margin-bottom: 10px;
+    }
+
+    .toc-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      font-size: 0.875rem;
+    }
+
+    .toc-link {
+      padding: 8px 12px;
+      border-radius: 0 8px 8px 0;
+      border-left: 2px solid transparent;
+      color: var(--slate-600);
+      text-decoration: none;
+      transition: all 0.16s ease;
+    }
+
+    .toc-link:hover {
+      color: var(--ink);
+      background-color: var(--slate-50);
+    }
+
+    .toc-link.active {
+      color: var(--brand);
+      font-weight: 600;
+      background-color: var(--brand-soft);
+      border-left-color: var(--brand);
+    }
+
+    /* =====================================================================
+       ARTICLE SECTIONS & CARDS
+    ===================================================================== */
+    .article-body {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    @media (min-width: 640px) {
+      .article-body {
+        gap: 28px;
+      }
+    }
+
+    .term-section {
+      background-color: var(--surface);
+      border: 1px solid rgba(226, 232, 240, 0.9);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    @media (min-width: 640px) {
+      .term-section {
+        padding: 32px;
+      }
+    }
+
+    .term-section h2 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 16px;
+      line-height: 1.3;
+    }
+
+    @media (min-width: 640px) {
+      .term-section h2 {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+      }
+    }
+
+    .term-section.compact-heading h2 {
+      margin-bottom: 12px;
+    }
+
+    .section-content {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      color: var(--slate-700);
+    }
+
+    .section-content strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .section-note {
+      padding-top: 4px;
+      color: var(--slate-600);
+    }
+
+    /* Working Hours Info Callout */
+    .info-callout {
+      margin-top: 4px;
+      padding: 16px;
+      border-radius: 12px;
+      background-color: rgba(236, 245, 241, 0.7);
+      border: 1px solid var(--brand-border);
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .info-callout {
+        padding: 20px;
+      }
+    }
+
+    .info-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background-color: var(--surface);
+      border: 1px solid var(--brand-border);
+      color: var(--brand);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .info-icon svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .info-callout p {
+      font-size: 0.875rem;
+      color: var(--body);
+      line-height: 1.625;
+    }
+
+    @media (min-width: 640px) {
+      .info-callout p {
+        font-size: 0.95rem;
+      }
+    }
+
+    /* After Year 1 Options Grid */
+    .options-wrapper {
+      padding-top: 16px;
+      margin-top: 4px;
+      border-top: 1px solid var(--slate-100);
+    }
+
+    .options-heading {
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: var(--ink);
+      font-size: 1rem;
+      margin-bottom: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .options-heading {
+        font-size: 1.125rem;
+      }
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .options-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
     .option-card {
+      border-radius: 12px;
+      border: 1px solid var(--slate-200);
+      background-color: rgba(248, 250, 252, 0.6);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
       transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
     }
 
     .option-card:hover {
-      border-color: #0F4C3A;
+      border-color: var(--brand);
       box-shadow: 0 8px 24px -6px rgba(15, 76, 58, 0.10);
       transform: translateY(-1px);
     }
 
-    /* =====================================================================
-       CLEAN PRINT / SAVE AS PDF STYLES
-    ===================================================================== */
-    @media print {
-      body {
-        background: #FFFFFF !important;
-        color: #111111 !important;
-        font-size: 11pt !important;
-        line-height: 1.55 !important;
-      }
+    .option-pill {
+      display: inline-flex;
+      align-items: center;
+      align-self: flex-start;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
 
-      header,
-      .no-print,
-      #mobile-toc-wrapper,
-      #desktop-toc-sidebar {
-        display: none !important;
-      }
+    .option-pill.green {
+      background-color: var(--brand-soft);
+      color: var(--brand);
+    }
 
-      main {
-        padding: 0 !important;
-        margin: 0 !important;
-      }
+    .option-pill.slate {
+      background-color: rgba(226, 232, 240, 0.8);
+      color: var(--body);
+    }
 
-      .print-full-width {
-        display: block !important;
-        max-width: 100% !important;
-        width: 100% !important;
-      }
+    .option-card p {
+      font-size: 0.875rem;
+      color: var(--slate-700);
+      line-height: 1.625;
+    }
 
-      section.term-section {
-        break-inside: avoid;
-        box-shadow: none !important;
-        border: none !important;
-        border-bottom: 1px solid #E2E8F0 !important;
-        border-radius: 0 !important;
-        padding: 14px 0 !important;
-        margin: 0 !important;
-      }
-
-      a {
-        color: #111111 !important;
-        text-decoration: underline !important;
-      }
-
-      .print-header {
-        display: block !important;
-        margin-bottom: 16px;
-        border-bottom: 2px solid #111111;
-        padding-bottom: 8px;
+    @media (min-width: 640px) {
+      .option-card p {
+        font-size: 0.94rem;
       }
     }
 
-    .print-header {
-      display: none;
+    /* Amber Fraud / Legal Warning Callout */
+    .warning-callout {
+      margin-top: 4px;
+      padding: 20px;
+      border-radius: 12px;
+      background-color: var(--amber-bg);
+      border: 1px solid var(--amber-border);
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .warning-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background-color: var(--amber-icon-bg);
+      color: var(--amber-icon);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .warning-icon svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .warning-callout p {
+      font-size: 0.875rem;
+      color: var(--amber-ink);
+      line-height: 1.625;
+    }
+
+    @media (min-width: 640px) {
+      .warning-callout p {
+        font-size: 0.95rem;
+      }
+    }
+
+    .warning-callout strong {
+      color: var(--amber-ink);
+      font-weight: 600;
+    }
+
+    /* Dark Contact Card */
+    .contact-card {
+      background-color: var(--ink);
+      color: var(--surface);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+      border: none;
+    }
+
+    @media (min-width: 640px) {
+      .contact-card {
+        padding: 32px;
+      }
+    }
+
+    .contact-inner {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    @media (min-width: 640px) {
+      .contact-inner {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    .contact-card h2 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--surface);
+      margin-bottom: 8px;
+    }
+
+    @media (min-width: 640px) {
+      .contact-card h2 {
+        font-size: 1.5rem;
+      }
+    }
+
+    .contact-text {
+      color: var(--slate-300);
+      font-size: 0.875rem;
+      line-height: 1.625;
+    }
+
+    @media (min-width: 640px) {
+      .contact-text {
+        font-size: 1rem;
+      }
+    }
+
+    .contact-inline-link {
+      color: var(--lime);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      transition: color 0.15s ease;
+    }
+
+    .contact-inline-link:hover {
+      color: var(--surface);
+    }
+
+    .contact-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 12px;
+      background-color: var(--lime);
+      color: var(--lime-ink);
+      font-weight: 600;
+      font-size: 0.875rem;
+      text-decoration: none;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+      transition: filter 0.15s ease;
+    }
+
+    .contact-cta:hover {
+      filter: brightness(0.95);
+    }
+
+    .contact-cta svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    /* Closing Reference Line */
+    .closing-ref {
+      padding: 8px;
+      text-align: center;
+      font-size: 0.875rem;
+      color: var(--slate-600);
+    }
+
+    @media (min-width: 640px) {
+      .closing-ref {
+        text-align: left;
+      }
+    }
+
+    /* =====================================================================
+       FOOTER
+    ===================================================================== */
+    .site-footer {
+      border-top: 1px solid var(--slate-200);
+      background-color: var(--surface);
+      margin-top: 48px;
+    }
+
+    .footer-inner {
+      max-width: 1152px;
+      margin: 0 auto;
+      padding: 32px 16px;
+    }
+
+    @media (min-width: 640px) {
+      .footer-inner {
+        padding: 40px 24px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .footer-inner {
+        padding: 40px 32px;
+      }
+    }
+
+    .footer-top {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--slate-100);
+    }
+
+    @media (min-width: 640px) {
+      .footer-top {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    .footer-brand {
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: var(--ink);
+      font-size: 0.875rem;
+    }
+
+    .footer-links {
+      font-size: 0.875rem;
+      color: var(--slate-600);
+    }
+
+    .footer-links a {
+      font-weight: 500;
+      color: var(--body);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      transition: color 0.15s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--brand);
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.75rem;
+      color: var(--slate-500);
+    }
+
+    @media (min-width: 640px) {
+      .footer-bottom {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    .footer-back {
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .footer-back:hover {
+      color: var(--brand);
     }
   </style>
 </head>
-<body class="min-h-screen flex flex-col">
+<body>
 
   <!-- =================================================================
        MAIN CONTENT
   ================================================================== -->
-  <main class="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 lg:py-14">
-
-    <!-- Print-only Document Title -->
-    <div class="print-header">
-      <div class="text-xs uppercase tracking-wider text-slate-500">heyiamfaiz.com &middot; Mohd Faiz</div>
-      <div class="text-xl font-bold">Terms &amp; Conditions</div>
-    </div>
+  <main class="main-container">
 
     <!-- Page Header / Hero Band -->
-    <div class="max-w-3xl mb-8 sm:mb-12">
-      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-soft border border-brand-border text-brand text-xs font-semibold tracking-wide mb-4">
-        <span class="w-1.5 h-1.5 rounded-full bg-brand"></span>
+    <div class="hero-band">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
         Legal &amp; Working Terms
       </div>
 
-      <h1 class="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-extrabold text-slate-900 tracking-tight leading-tight mb-4">
-        Terms &amp; Conditions 📄
-      </h1>
+      <h1 class="hero-title">Terms &amp; Conditions 📄</h1>
 
-      <p class="text-base sm:text-[1.0625rem] text-slate-600 leading-relaxed">
-        These Terms explain how I work, what you receive, how payments work, and what I expect from you. By using this website, hiring me, or paying an invoice, you agree to these Terms &amp; Conditions, my <a href="https://heyiamfaiz.com/refund-policy.html" class="font-medium text-brand underline underline-offset-2 hover:text-brand-hover">Refund Policy</a>, and my <a href="https://heyiamfaiz.com/privacy-policy.html" class="font-medium text-brand underline underline-offset-2 hover:text-brand-hover">Privacy Policy</a>.
+      <p class="hero-intro">
+        These Terms explain how I work, what you receive, how payments work, and what I expect from you. By using this website, hiring me, or paying an invoice, you agree to these Terms &amp; Conditions, my <a href="https://heyiamfaiz.com/refund-policy.html" class="text-link">Refund Policy</a>, and my <a href="https://heyiamfaiz.com/privacy-policy.html" class="text-link">Privacy Policy</a>.
       </p>
     </div>
 
-    <!-- Mobile Collapsible Table of Contents (< 960px) -->
-    <div id="mobile-toc-wrapper" class="no-print lg:hidden mb-6 bg-white border border-slate-200 rounded-xl shadow-sm overflow-hidden">
-      <button id="mobile-toc-toggle" type="button" aria-expanded="false" aria-controls="mobile-toc-panel" class="w-full px-4 py-3.5 flex items-center justify-between text-left text-sm font-semibold text-slate-900 hover:bg-slate-50 transition-colors cursor-pointer">
-        <span class="flex items-center gap-2">
-          <svg class="w-4 h-4 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" x2="21" y1="6" y2="6"></line><line x1="8" x2="21" y1="12" y2="12"></line><line x1="8" x2="21" y1="18" y2="18"></line><line x1="3" x2="3.01" y1="6" y2="6"></line><line x1="3" x2="3.01" y1="12" y2="12"></line><line x1="3" x2="3.01" y1="18" y2="18"></line></svg>
+    <!-- Mobile Collapsible Table of Contents (< 1024px) -->
+    <div id="mobile-toc-wrapper" class="mobile-toc">
+      <button id="mobile-toc-toggle" type="button" aria-expanded="false" aria-controls="mobile-toc-panel" class="mobile-toc-btn">
+        <span class="mobile-toc-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" x2="21" y1="6" y2="6"></line><line x1="8" x2="21" y1="12" y2="12"></line><line x1="8" x2="21" y1="18" y2="18"></line><line x1="3" x2="3.01" y1="6" y2="6"></line><line x1="3" x2="3.01" y1="12" y2="12"></line><line x1="3" x2="3.01" y1="18" y2="18"></line></svg>
           Jump to section
         </span>
-        <svg id="mobile-toc-chevron" class="w-4 h-4 text-slate-500 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg>
+        <svg id="mobile-toc-chevron" class="mobile-toc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
       </button>
-      <div id="mobile-toc-panel" class="mobile-toc-panel border-t border-slate-100 bg-slate-50/50">
-        <nav aria-label="Mobile Table of Contents" class="p-2 flex flex-col gap-0.5 text-sm">
-          <a href="#who-i-am" class="mobile-toc-link px-3 py-2 rounded-lg text-slate-700 hover:bg-white hover:text-brand transition-colors">Who I Am</a>
-          <a href="#how-we-work" class="mobile-toc-link px-3 py-2 rounded-lg text-slate-700 hover:bg-white hover:text-brand transition-colors">How We Work</a>
-          <a href="#development-hosting" class="mobile-toc-link px-3 py-2 rounded-lg text-slate-700 hover:bg-white hover:text-brand transition-colors">1. Development &amp; Hosting</a>
-          <a href="#marketing-growth" class="mobile-toc-link px-3 py-2 rounded-lg text-slate-700 hover:bg-white hover:text-brand transition-colors">2. Marketing &amp; Growth</a>
-          <a href="#msmed-act" class="mobile-toc-link px-3 py-2 rounded-lg text-slate-700 hover:bg-white hover:text-brand transition-colors">3. MSMED Act Protection</a>
-          <a href="#scope-termination" class="mobile-toc-link px-3 py-2 rounded-lg text-slate-700 hover:bg-white hover:text-brand transition-colors">4. Scope &amp; Termination</a>
-          <a href="#portfolio-liability" class="mobile-toc-link px-3 py-2 rounded-lg text-slate-700 hover:bg-white hover:text-brand transition-colors">5. Portfolio &amp; Liability</a>
-          <a href="#governing-law" class="mobile-toc-link px-3 py-2 rounded-lg text-slate-700 hover:bg-white hover:text-brand transition-colors">6. Governing Law</a>
-          <a href="#contact" class="mobile-toc-link px-3 py-2 rounded-lg text-slate-700 hover:bg-white hover:text-brand transition-colors">Contact</a>
+      <div id="mobile-toc-panel" class="mobile-toc-panel">
+        <nav aria-label="Mobile Table of Contents" class="mobile-toc-nav">
+          <a href="#who-i-am" class="mobile-toc-link">Who I Am</a>
+          <a href="#how-we-work" class="mobile-toc-link">How We Work</a>
+          <a href="#development-hosting" class="mobile-toc-link">1. Development &amp; Hosting</a>
+          <a href="#marketing-growth" class="mobile-toc-link">2. Marketing &amp; Growth</a>
+          <a href="#msmed-act" class="mobile-toc-link">3. MSMED Act Protection</a>
+          <a href="#scope-termination" class="mobile-toc-link">4. Scope &amp; Termination</a>
+          <a href="#portfolio-liability" class="mobile-toc-link">5. Portfolio &amp; Liability</a>
+          <a href="#governing-law" class="mobile-toc-link">6. Governing Law</a>
+          <a href="#contact" class="mobile-toc-link">Contact</a>
         </nav>
       </div>
     </div>
 
-    <!-- 2-Column Editorial Layout on Desktop (>= 960px / lg) -->
-    <div class="grid grid-cols-1 lg:grid-cols-[260px_minmax(0,1fr)] gap-8 lg:gap-12 items-start print-full-width">
+    <!-- 2-Column Editorial Layout on Desktop (>= 1024px) -->
+    <div class="editorial-grid">
 
       <!-- Left Sticky Table of Contents (Desktop) -->
-      <aside id="desktop-toc-sidebar" class="no-print hidden lg:block sticky top-24">
-        <div class="bg-white border border-slate-200/90 rounded-2xl p-4 shadow-sm">
-          <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 px-3 mb-2.5">
-            On this page
-          </p>
-          <nav aria-label="Table of Contents" class="flex flex-col gap-0.5 text-[0.875rem]">
-            <a href="#who-i-am" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">Who I Am</a>
-            <a href="#how-we-work" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">How We Work</a>
-            <a href="#development-hosting" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">1. Development &amp; Hosting</a>
-            <a href="#marketing-growth" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">2. Marketing &amp; Growth</a>
-            <a href="#msmed-act" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">3. MSMED Act Protection</a>
-            <a href="#scope-termination" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">4. Scope &amp; Termination</a>
-            <a href="#portfolio-liability" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">5. Portfolio &amp; Liability</a>
-            <a href="#governing-law" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">6. Governing Law</a>
-            <a href="#contact" class="toc-link px-3 py-2 rounded-r-lg border-l-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50">Contact</a>
+      <aside id="desktop-toc-sidebar" class="desktop-toc">
+        <div class="toc-card">
+          <p class="toc-heading">On this page</p>
+          <nav aria-label="Table of Contents" class="toc-nav">
+            <a href="#who-i-am" class="toc-link">Who I Am</a>
+            <a href="#how-we-work" class="toc-link">How We Work</a>
+            <a href="#development-hosting" class="toc-link">1. Development &amp; Hosting</a>
+            <a href="#marketing-growth" class="toc-link">2. Marketing &amp; Growth</a>
+            <a href="#msmed-act" class="toc-link">3. MSMED Act Protection</a>
+            <a href="#scope-termination" class="toc-link">4. Scope &amp; Termination</a>
+            <a href="#portfolio-liability" class="toc-link">5. Portfolio &amp; Liability</a>
+            <a href="#governing-law" class="toc-link">6. Governing Law</a>
+            <a href="#contact" class="toc-link">Contact</a>
           </nav>
         </div>
       </aside>
 
       <!-- Right Main Document Content -->
-      <article class="flex flex-col gap-6 sm:gap-7">
+      <article class="article-body">
 
         <!-- Section: Who I Am -->
-        <section id="who-i-am" class="term-section bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-8 shadow-sm">
-          <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-3">Who I Am</h2>
-          <p class="text-slate-700 leading-relaxed">
+        <section id="who-i-am" class="term-section compact-heading">
+          <h2>Who I Am</h2>
+          <p class="section-content">
             heyiamfaiz.com is owned and operated by Mohd Faiz (operating as Faiz, Digital Strategist), an independent sole proprietor based in India. I provide e-commerce website development, managed hosting, and marketing and growth services through this website.
           </p>
         </section>
 
         <!-- Section: How We Work & Communicate -->
-        <section id="how-we-work" class="term-section bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-8 shadow-sm">
-          <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-5">How We Work &amp; Communicate</h2>
+        <section id="how-we-work" class="term-section">
+          <h2>How We Work &amp; Communicate</h2>
 
-          <div class="space-y-4 text-slate-700">
+          <div class="section-content">
             <p>
-              <strong class="text-slate-900 font-semibold">Official record:</strong> All official commercial details, including pricing, scope, deliverables, payment milestones, and timelines, will be shared by email at <a href="mailto:contact@heyiamfaiz.com" class="font-medium text-brand underline underline-offset-2 hover:text-brand-hover">contact@heyiamfaiz.com</a> before work begins. These email discussions form part of our project agreement.
+              <strong>Official record:</strong> All official commercial details, including pricing, scope, deliverables, payment milestones, and timelines, will be shared by email at <a href="mailto:contact@heyiamfaiz.com" class="text-link">contact@heyiamfaiz.com</a> before work begins. These email discussions form part of our project agreement.
             </p>
 
             <p>
-              <strong class="text-slate-900 font-semibold">WhatsApp and calls:</strong> These are for quick updates and daily coordination. Any change to the agreed scope, price, deadlines, or other commercial terms must be confirmed by email.
+              <strong>WhatsApp and calls:</strong> These are for quick updates and daily coordination. Any change to the agreed scope, price, deadlines, or other commercial terms must be confirmed by email.
             </p>
 
-            <!-- Subtle Info Callout Card for Working Hours -->
-            <div class="mt-5 p-4 sm:p-5 rounded-xl bg-brand-soft/70 border border-brand-border flex items-start gap-3.5">
-              <div class="w-9 h-9 rounded-lg bg-white border border-brand-border text-brand flex items-center justify-center shrink-0 mt-0.5">
-                <svg class="w-4.5 h-4.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            <div class="info-callout">
+              <div class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
               </div>
-              <p class="text-sm sm:text-[0.95rem] text-slate-800 leading-relaxed">
-                <strong class="text-slate-900 font-semibold">Working hours:</strong> Tuesday to Saturday, 12:00 PM to 5:00 PM IST, excluding public holidays. Please allow 24–48 business hours for email replies. Urgent WhatsApp support is reserved for critical website downtime or checkout failures.
+              <p>
+                <strong>Working hours:</strong> Tuesday to Saturday, 12:00 PM to 5:00 PM IST, excluding public holidays. Please allow 24–48 business hours for email replies. Urgent WhatsApp support is reserved for critical website downtime or checkout failures.
               </p>
             </div>
           </div>
         </section>
 
         <!-- Section: 1. E-Commerce Website Development & Hosting -->
-        <section id="development-hosting" class="term-section bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-8 shadow-sm">
-          <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-5">1. E-Commerce Website Development &amp; Hosting</h2>
+        <section id="development-hosting" class="term-section">
+          <h2>1. E-Commerce Website Development &amp; Hosting</h2>
 
-          <div class="space-y-4 text-slate-700">
+          <div class="section-content">
             <p>
-              <strong class="text-slate-900 font-semibold">14-day build:</strong> The standard website build is delivered on my staging server within 14 days, subject to the agreed scope and the terms below. Work begins after the initial booking payment clears.
+              <strong>14-day build:</strong> The standard website build is delivered on my staging server within 14 days, subject to the agreed scope and the terms below. Work begins after the initial booking payment clears.
             </p>
 
             <p>
-              <strong class="text-slate-900 font-semibold">Final payment:</strong> The remaining balance is due on Day 14 when I send you the staging website link by email. This payment deadline still applies if items such as product photos, text, GST details, payment gateway KYC, or courier verification are pending from your side.
+              <strong>Final payment:</strong> The remaining balance is due on Day 14 when I send you the staging website link by email. This payment deadline still applies if items such as product photos, text, GST details, payment gateway KYC, or courier verification are pending from your side.
             </p>
 
             <p>
-              <strong class="text-slate-900 font-semibold">Technical review:</strong> You have three business days after receiving the staging link or project milestone to report technical defects by email. If you do not report any defects within this period, the deliverable will be treated as accepted for the purposes of our review process, subject to applicable law and any rights that cannot legally be excluded.
+              <strong>Technical review:</strong> You have three business days after receiving the staging link or project milestone to report technical defects by email. If you do not report any defects within this period, the deliverable will be treated as accepted for the purposes of our review process, subject to applicable law and any rights that cannot legally be excluded.
             </p>
 
             <p>
-              <strong class="text-slate-900 font-semibold">Missing content:</strong> If you do not provide product images or text within seven days of kickoff, I may use placeholder products so the build can continue on schedule. The Day 14 payment milestone remains as agreed, although client-side delays may affect the final launch.
+              <strong>Missing content:</strong> If you do not provide product images or text within seven days of kickoff, I may use placeholder products so the build can continue on schedule. The Day 14 payment milestone remains as agreed, although client-side delays may affect the final launch.
             </p>
 
             <p>
-              <strong class="text-slate-900 font-semibold">Ownership after full payment:</strong> Once your final website payment clears, ownership of the agreed final website work, custom design, product database, and website-related client data will transfer to you, subject to applicable law, third-party rights, and software licence terms. Your domain will be transferred or remain under your control as agreed. Until full payment is received, unpaid work remains subject to my contractual rights.
+              <strong>Ownership after full payment:</strong> Once your final website payment clears, ownership of the agreed final website work, custom design, product database, and website-related client data will transfer to you, subject to applicable law, third-party rights, and software licence terms. Your domain will be transferred or remain under your control as agreed. Until full payment is received, unpaid work remains subject to my contractual rights.
             </p>
 
             <p>
-              <strong class="text-slate-900 font-semibold">Managed hosting and access:</strong> Year-one website packages include 12 months of managed cloud hosting on my servers where specified in your proposal. You receive Shop Manager access to manage products, prices, inventory, orders, coupons, and customers. I manage the technical server and plugin backend.
+              <strong>Managed hosting and access:</strong> Year-one website packages include 12 months of managed cloud hosting on my servers where specified in your proposal. You receive Shop Manager access to manage products, prices, inventory, orders, coupons, and customers. I manage the technical server and plugin backend.
             </p>
 
-            <!-- After the first year: 2-column comparison cards -->
-            <div class="pt-4 mt-4 border-t border-slate-100">
-              <p class="font-display font-bold text-slate-900 text-base sm:text-lg mb-4">
-                After the first year: You have two options:
-              </p>
+            <div class="options-wrapper">
+              <p class="options-heading">After the first year, you have two options:</p>
 
-              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <!-- Option 1 -->
-                <div class="option-card rounded-xl border border-slate-200 bg-slate-50/60 p-5 flex flex-col">
-                  <div class="inline-flex items-center self-start px-2.5 py-0.5 rounded-full bg-brand-soft text-brand text-xs font-semibold mb-3">
-                    Option 1
-                  </div>
-                  <p class="text-sm sm:text-[0.94rem] text-slate-700 leading-relaxed">
-                    <strong class="text-slate-900 font-semibold">Option 1 — Renew managed hosting:</strong> Pay the agreed annual hosting and maintenance fee, due seven days before the one-year anniversary. I will continue the agreed hosting, backups, security, and updates. Where the agreed renewal terms permit it, the server may be paused 48 hours after the due date, and a previously agreed reactivation fee may apply.
+              <div class="options-grid">
+                <div class="option-card">
+                  <div class="option-pill green">Option 1</div>
+                  <p>
+                    <strong>Renew managed hosting:</strong> Pay the agreed annual hosting and maintenance fee, due seven days before the one-year anniversary. I will continue the agreed hosting, backups, security, and updates. Where the agreed renewal terms permit it, the server may be paused 48 hours after the due date, and a previously agreed reactivation fee may apply.
                   </p>
                 </div>
 
-                <!-- Option 2 -->
-                <div class="option-card rounded-xl border border-slate-200 bg-slate-50/60 p-5 flex flex-col">
-                  <div class="inline-flex items-center self-start px-2.5 py-0.5 rounded-full bg-slate-200/80 text-slate-800 text-xs font-semibold mb-3">
-                    Option 2
-                  </div>
-                  <p class="text-sm sm:text-[0.94rem] text-slate-700 leading-relaxed">
-                    <strong class="text-slate-900 font-semibold">Option 2 — Move to your own hosting:</strong> After full payment, you may request a complete downloadable backup of your website files and database at no exit cost. Email me at least seven days before renewal to arrange the migration. My agency-wide paid plugin licences will not necessarily transfer, so you may need your own licences on the new server.
+                <div class="option-card">
+                  <div class="option-pill slate">Option 2</div>
+                  <p>
+                    <strong>Move to your own hosting:</strong> After full payment, you may request a complete downloadable backup of your website files and database at no exit cost. Email me at least seven days before renewal to arrange the migration. My agency-wide paid plugin licences will not necessarily transfer, so you may need your own licences on the new server.
                   </p>
                 </div>
               </div>
@@ -318,134 +950,133 @@
         </section>
 
         <!-- Section: 2. Marketing & Growth Partnerships -->
-        <section id="marketing-growth" class="term-section bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-8 shadow-sm">
-          <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-5">2. Marketing &amp; Growth Partnerships</h2>
+        <section id="marketing-growth" class="term-section">
+          <h2>2. Marketing &amp; Growth Partnerships</h2>
 
-          <div class="space-y-4 text-slate-700">
+          <div class="section-content">
             <p>
-              <strong class="text-slate-900 font-semibold">Initial commitment and monthly retainers:</strong> Marketing services begin with the initial commitment period stated in your written email proposal. This gives time for tracking setup, creative testing, and conversion optimisation. Services then continue on the agreed monthly retainer cycle.
+              <strong>Initial commitment and monthly retainers:</strong> Marketing services begin with the initial commitment period stated in your written email proposal. This gives time for tracking setup, creative testing, and conversion optimisation. Services then continue on the agreed monthly retainer cycle.
             </p>
 
             <p>
-              <strong class="text-slate-900 font-semibold">Performance-based fees:</strong> If we agree by email to a percentage of store revenue, the fee will be calculated on Net Delivered Revenue above the agreed monthly baseline.
+              <strong>Performance-based fees:</strong> If we agree by email to a percentage of store revenue, the fee will be calculated on Net Delivered Revenue above the agreed monthly baseline.
             </p>
 
             <p>
-              <strong class="text-slate-900 font-semibold">How delivered revenue is counted:</strong> Revenue is verified on the seventh day of the following month using your store backend and courier dashboard, such as Shiprocket or Delhivery. Only orders marked "Delivered" count. Cancelled orders and returns to origin (RTOs) are excluded. You must maintain the agreed read-only access to your store, courier, and advertising accounts for verification.
+              <strong>How delivered revenue is counted:</strong> Revenue is verified on the seventh day of the following month using your store backend and courier dashboard, such as Shiprocket or Delhivery. Only orders marked "Delivered" count. Cancelled orders and returns to origin (RTOs) are excluded. You must maintain the agreed read-only access to your store, courier, and advertising accounts for verification.
             </p>
 
             <p>
-              <strong class="text-slate-900 font-semibold">Advertising spend:</strong> You pay advertising budgets directly through your own Meta, Google, or other advertising accounts using your own payment methods.
+              <strong>Advertising spend:</strong> You pay advertising budgets directly through your own Meta, Google, or other advertising accounts using your own payment methods.
             </p>
 
             <p>
-              <strong class="text-slate-900 font-semibold">Results:</strong> I use data-driven strategies to improve marketing performance. However, I cannot guarantee specific sales, profits, or return on ad spend (ROAS), because results also depend on market demand, pricing, advertising algorithms, and logistics.
+              <strong>Results:</strong> I use data-driven strategies to improve marketing performance. However, I cannot guarantee specific sales, profits, or return on ad spend (ROAS), because results also depend on market demand, pricing, advertising algorithms, and logistics.
             </p>
           </div>
         </section>
 
         <!-- Section: 3. Payment Protection Under the MSMED Act, 2006 -->
-        <section id="msmed-act" class="term-section bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-8 shadow-sm">
-          <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-5">3. Payment Protection Under the MSMED Act, 2006</h2>
+        <section id="msmed-act" class="term-section">
+          <h2>3. Payment Protection Under the MSMED Act, 2006</h2>
 
-          <div class="space-y-4 text-slate-700">
+          <div class="section-content">
             <p>
-              <strong class="text-slate-900 font-semibold">Payment deadlines:</strong> Invoices must be paid by the milestones or billing dates stated in our written agreement, subject to the payment timelines required by Section 15 of the Micro, Small and Medium Enterprises Development Act, 2006 (MSMED Act), where applicable.
+              <strong>Payment deadlines:</strong> Invoices must be paid by the milestones or billing dates stated in our written agreement, subject to the payment timelines required by Section 15 of the Micro, Small and Medium Enterprises Development Act, 2006 (MSMED Act), where applicable.
             </p>
 
             <p>
-              <strong class="text-slate-900 font-semibold">Overdue payments:</strong> If an invoice remains unpaid for more than seven days after its due date, I may pause active development or marketing work. Managed hosting may also be suspended where permitted by the agreement and applicable law, with reasonable notice where appropriate.
+              <strong>Overdue payments:</strong> If an invoice remains unpaid for more than seven days after its due date, I may pause active development or marketing work. Managed hosting may also be suspended where permitted by the agreement and applicable law, with reasonable notice where appropriate.
             </p>
 
             <p>
-              <strong class="text-slate-900 font-semibold">Statutory interest:</strong> Where the MSMED Act applies, delayed payments may attract compound interest with monthly rests at three times the RBI-notified bank rate, as provided by Section 16 of the Act. The applicable statutory due date and interest period will be determined under the Act. Eligible claims may be pursued through the appropriate Micro and Small Enterprises Facilitation Council or other lawful recovery process.
+              <strong>Statutory interest:</strong> Where the MSMED Act applies, delayed payments may attract compound interest with monthly rests at three times the RBI-notified bank rate, as provided by Section 16 of the Act. The applicable statutory due date and interest period will be determined under the Act. Eligible claims may be pursued through the appropriate Micro and Small Enterprises Facilitation Council or other lawful recovery process.
             </p>
           </div>
         </section>
 
         <!-- Section: 4. Scope Changes, Abandonment & Ending a Project -->
-        <section id="scope-termination" class="term-section bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-8 shadow-sm">
-          <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-5">4. Scope Changes, Abandonment &amp; Ending a Project</h2>
+        <section id="scope-termination" class="term-section">
+          <h2>4. Scope Changes, Abandonment &amp; Ending a Project</h2>
 
-          <div class="space-y-4 text-slate-700">
+          <div class="section-content">
             <p>
-              <strong class="text-slate-900 font-semibold">Extra work:</strong> Any work outside the agreed email scope will be quoted separately and started after written approval.
+              <strong>Extra work:</strong> Any work outside the agreed email scope will be quoted separately and started after written approval.
             </p>
 
             <p>
-              <strong class="text-slate-900 font-semibold">Project inactivity:</strong> If you do not provide required feedback, information, or access for 21 consecutive days, I may pause the project and notify you. Outstanding amounts for work completed and agreed expenses remain payable. Restarting may require an agreed reactivation fee.
+              <strong>Project inactivity:</strong> If you do not provide required feedback, information, or access for 21 consecutive days, I may pause the project and notify you. Outstanding amounts for work completed and agreed expenses remain payable. Restarting may require an agreed reactivation fee.
             </p>
 
             <p>
-              <strong class="text-slate-900 font-semibold">Ending a retainer:</strong> After the initial commitment period, either party may end an ongoing monthly retainer by giving 14 days' written notice to <a href="mailto:contact@heyiamfaiz.com" class="font-medium text-brand underline underline-offset-2 hover:text-brand-hover">contact@heyiamfaiz.com</a>. Base fees and earned performance fees up to the effective termination date remain payable, subject to the agreement and applicable law.
+              <strong>Ending a retainer:</strong> After the initial commitment period, either party may end an ongoing monthly retainer by giving 14 days' written notice to <a href="mailto:contact@heyiamfaiz.com" class="text-link">contact@heyiamfaiz.com</a>. Base fees and earned performance fees up to the effective termination date remain payable, subject to the agreement and applicable law.
             </p>
 
-            <p class="pt-1 text-slate-600">
-              Please also read the <a href="https://heyiamfaiz.com/refund-policy.html" class="font-medium text-brand underline underline-offset-2 hover:text-brand-hover">Refund Policy</a> for cancellation and refund conditions.
+            <p class="section-note">
+              Please also read the <a href="https://heyiamfaiz.com/refund-policy.html" class="text-link">Refund Policy</a> for cancellation and refund conditions.
             </p>
           </div>
         </section>
 
         <!-- Section: 5. Portfolio, Third Parties & Legal Protection -->
-        <section id="portfolio-liability" class="term-section bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-8 shadow-sm">
-          <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-5">5. Portfolio, Third Parties &amp; Legal Protection</h2>
+        <section id="portfolio-liability" class="term-section">
+          <h2>5. Portfolio, Third Parties &amp; Legal Protection</h2>
 
-          <div class="space-y-4 text-slate-700">
+          <div class="section-content">
             <p>
-              <strong class="text-slate-900 font-semibold">Portfolio:</strong> I may display completed work in my portfolio unless you ask me not to in writing. I will not knowingly publish confidential business information or customer data as portfolio material.
+              <strong>Portfolio:</strong> I may display completed work in my portfolio unless you ask me not to in writing. I will not knowingly publish confidential business information or customer data as portfolio material.
             </p>
 
             <p>
-              <strong class="text-slate-900 font-semibold">Third-party platforms:</strong> I am not responsible for third-party policy changes, advertising account bans, payment gateway holds, courier delays, or outages outside my reasonable control.
+              <strong>Third-party platforms:</strong> I am not responsible for third-party policy changes, advertising account bans, payment gateway holds, courier delays, or outages outside my reasonable control.
             </p>
 
             <p>
-              <strong class="text-slate-900 font-semibold">Liability:</strong> To the extent permitted by law, my liability will be limited to the fees paid for the affected service during the 30 days before the event giving rise to the claim. This limit does not apply to liability that cannot legally be limited or excluded.
+              <strong>Liability:</strong> To the extent permitted by law, my liability will be limited to the fees paid for the affected service during the 30 days before the event giving rise to the claim. This limit does not apply to liability that cannot legally be limited or excluded.
             </p>
 
             <p>
               You are responsible for claims arising from your products, supplied content, tax or GST compliance, and store operations, except to the extent caused by my own breach or unlawful conduct.
             </p>
 
-            <!-- Amber / Warning-Tinted Subtle Border Callout -->
-            <div class="mt-5 p-5 rounded-xl bg-amber-50/75 border border-amber-300/80 flex items-start gap-3.5">
-              <div class="w-9 h-9 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center shrink-0 mt-0.5">
-                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path><path d="M12 9v4"></path><path d="M12 17h.01"></path></svg>
+            <div class="warning-callout">
+              <div class="warning-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path><path d="M12 9v4"></path><path d="M12 17h.01"></path></svg>
               </div>
-              <p class="text-sm sm:text-[0.95rem] text-amber-950 leading-relaxed">
-                <strong class="font-semibold text-amber-950">Fraud, illegal use, and legal costs:</strong> You must not use my websites, hosting, or marketing services for any scam, fraud, fake promises, illegal goods, or unlawful activity. I am not responsible or liable if you scam, mislead, or harm any customer or third party using a website, ad campaign, or system I built or manage. If any customer dispute, cybercrime or police notice, government inquiry, or legal claim involves me because of your business or unlawful actions, you must pay all my legal fees, court costs, fines, and damages in full. I may also immediately suspend your hosting and stop all work without a refund if I reasonably suspect fraud or illegal activity.
+              <p>
+                <strong>Fraud, illegal use, and legal costs:</strong> You must not use my websites, hosting, or marketing services for any scam, fraud, fake promises, illegal goods, or unlawful activity. I am not responsible or liable if you scam, mislead, or harm any customer or third party using a website, ad campaign, or system I built or manage. If any customer dispute, cybercrime or police notice, government inquiry, or legal claim involves me because of your business or unlawful actions, you must pay all my legal fees, court costs, fines, and damages in full. I may also immediately suspend your hosting and stop all work without a refund if I reasonably suspect fraud or illegal activity.
               </p>
             </div>
           </div>
         </section>
 
         <!-- Section: 6. Governing Law & Disputes -->
-        <section id="governing-law" class="term-section bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-8 shadow-sm">
-          <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-3">6. Governing Law &amp; Disputes</h2>
-          <p class="text-slate-700 leading-relaxed">
+        <section id="governing-law" class="term-section compact-heading">
+          <h2>6. Governing Law &amp; Disputes</h2>
+          <p class="section-content">
             These Terms are governed by Indian law, including the Indian Contract Act, 1872, and the MSMED Act, 2006, where applicable. Disputes will be handled by the courts or statutory forums that have jurisdiction under applicable law. Delhi courts will have jurisdiction where legally permitted.
           </p>
         </section>
 
         <!-- Highlighted Contact Card -->
-        <section id="contact" class="term-section bg-slate-900 text-white rounded-2xl p-6 sm:p-8 shadow-md">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+        <section id="contact" class="term-section contact-card">
+          <div class="contact-inner">
             <div>
-              <h2 class="font-display text-xl sm:text-2xl font-bold text-white mb-2">Contact</h2>
-              <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-                For questions or formal requests, contact Mohd Faiz at <a href="mailto:contact@heyiamfaiz.com" class="text-[#D9F99D] underline underline-offset-2 hover:text-white transition-colors">contact@heyiamfaiz.com</a>.
+              <h2>Contact</h2>
+              <p class="contact-text">
+                For questions or formal requests, contact Mohd Faiz at <a href="mailto:contact@heyiamfaiz.com" class="contact-inline-link">contact@heyiamfaiz.com</a>.
               </p>
             </div>
-            <a href="mailto:contact@heyiamfaiz.com" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#D9F99D] text-slate-950 font-semibold text-sm hover:brightness-95 transition-all shrink-0 shadow-sm">
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+            <a href="mailto:contact@heyiamfaiz.com" class="contact-cta">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
               contact@heyiamfaiz.com
             </a>
           </div>
         </section>
 
         <!-- Closing Policy Reference Line -->
-        <div class="px-2 py-2 text-center sm:text-left text-sm text-slate-600">
-          Read the <a href="https://heyiamfaiz.com/terms-and-conditions.html" class="font-medium text-brand underline underline-offset-2 hover:text-brand-hover">Terms &amp; Conditions</a>, <a href="https://heyiamfaiz.com/refund-policy.html" class="font-medium text-brand underline underline-offset-2 hover:text-brand-hover">Refund Policy</a>, and <a href="https://heyiamfaiz.com/privacy-policy.html" class="font-medium text-brand underline underline-offset-2 hover:text-brand-hover">Privacy Policy</a>.
+        <div class="closing-ref">
+          Read the <a href="https://heyiamfaiz.com/refund-policy.html" class="text-link">Refund Policy</a> and <a href="https://heyiamfaiz.com/privacy-policy.html" class="text-link">Privacy Policy</a>.
         </div>
 
       </article>
@@ -455,23 +1086,20 @@
   <!-- =================================================================
        CLEAN MINIMAL FOOTER (NO YouTube link)
   ================================================================== -->
-  <footer class="border-t border-slate-200 bg-white mt-12">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-100">
-        <div>
-          <p class="font-display font-bold text-slate-900 text-sm">Faiz, Digital Strategist</p>
-          
-        </div>
-        <p class="text-sm text-slate-600">
-          <a href="https://heyiamfaiz.com" class="font-medium text-slate-800 hover:text-brand underline underline-offset-2">Home</a> &bull;
-          <a href="https://heyiamfaiz.com/about.html" class="font-medium text-slate-800 hover:text-brand underline underline-offset-2">About</a> &bull;
-      <a href="https://heyiamfaiz.com/refund-policy.html" class="font-medium text-slate-800 hover:text-brand underline underline-offset-2">Refund Policy</a> &bull;
-          <a href="https://heyiamfaiz.com/privacy-policy.html" class="font-medium text-slate-800 hover:text-brand underline underline-offset-2">Privacy Policy</a>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <p class="footer-brand">Faiz, Digital Strategist</p>
+        <p class="footer-links">
+          <a href="https://heyiamfaiz.com">Home</a> &bull;
+          <a href="https://heyiamfaiz.com/about.html">About</a> &bull;
+          <a href="https://heyiamfaiz.com/refund-policy.html">Refund Policy</a> &bull;
+          <a href="https://heyiamfaiz.com/privacy-policy.html">Privacy Policy</a>
         </p>
       </div>
-      <div class="pt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-500">
-        <p>&copy; Mohd Faiz </p>
-        <a href="https://heyiamfaiz.com" class="hover:text-brand transition-colors">&larr; Back to Home</a>
+      <div class="footer-bottom">
+        <p>&copy; Mohd Faiz</p>
+        <a href="https://heyiamfaiz.com" class="footer-back">&larr; Back to Home</a>
       </div>
     </div>
   </footer>
@@ -507,7 +1135,7 @@
         });
       }
 
-      // 3. Desktop Sidebar TOC Active Section Highlight (ScrollSpy)
+      // 2. Desktop Sidebar TOC Active Section Highlight (ScrollSpy)
       const sections = document.querySelectorAll('section.term-section[id]');
       const desktopLinks = document.querySelectorAll('#desktop-toc-sidebar .toc-link');
 
