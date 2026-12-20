@@ -100,12 +100,12 @@
     }
   </style>
 </head>
-<body class="min-h-screen font-sans antialiased">
+<body class="min-h-screen flex flex-col font-sans antialiased">
 
   <!-- =================================================================
        MAIN CONTAINER (Headerless Editorial Layout)
   ================================================================== -->
-  <main class="w-full max-w-[1060px] mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-16">
+  <main class="flex-1 w-full max-w-[1060px] mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-16">
 
     <!-- Mobile / Tablet Collapsible "Jump to section" Menu (< 1024px) -->
     <div class="lg:hidden mb-7">
@@ -242,79 +242,20 @@
           </p>
         </div>
 
-        <!-- Minimal Footer at Bottom of Main Content Column -->
-        <footer class="mt-10 pt-6 border-t border-[#e5e7eb] space-y-4 text-sm text-[#64748b]">
-          <!-- Clean inline links -->
-          <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-x-5 gap-y-2 text-[0.875rem]">
-            <a href="https://heyiamfaiz.com" class="text-[#334155] hover:text-[#4f46e5] hover:underline underline-offset-4 transition-colors">Home</a>
-            <a href="https://heyiamfaiz.com/terms-and-conditions.html" class="text-[#334155] hover:text-[#4f46e5] hover:underline underline-offset-4 transition-colors">Terms &amp; Conditions</a>
-            <a href="https://heyiamfaiz.com/refund-policy.html" class="text-[#334155] hover:text-[#4f46e5] hover:underline underline-offset-4 transition-colors">Refund Policy</a>
-            <a href="https://heyiamfaiz.com/privacy-policy.html" class="text-[#334155] hover:text-[#4f46e5] hover:underline underline-offset-4 transition-colors">Privacy Policy</a>
-          </nav>
-
-          <!-- Copyright -->
-          <p class="text-xs text-[#64748b]">
-            &copy; Mohd Faiz
-          </p>
-        </footer>
-
       </div>
     </div>
   </main>
 
   <!-- =================================================================
-       INLINE JAVASCRIPT (Scroll-spy, Mobile TOC Auto-Close, Copy Email)
+       FOOTER (Matching Homepage)
   ================================================================== -->
-  <script>
-    (function () {
-      // 1. Auto-close mobile <details> jump menu on link click
-      var mobileDetails = document.getElementById('mobile-toc');
-      var mobileLinks = document.querySelectorAll('.mobile-toc-link');
-
-      if (mobileDetails && mobileLinks.length) {
-        mobileLinks.forEach(function (link) {
-          link.addEventListener('click', function () {
-            mobileDetails.removeAttribute('open');
-          });
-        });
-      }
-
-      // 2. Desktop Sticky TOC Active Scroll-Spy via IntersectionObserver
-      var sections = document.querySelectorAll('section.about-section[id]');
-      var desktopLinks = document.querySelectorAll('#desktop-toc-sidebar .toc-link');
-
-      function setActiveLink(id) {
-        desktopLinks.forEach(function (link) {
-          if (link.getAttribute('href') === '#' + id) {
-            link.classList.add('active');
-          } else {
-            link.classList.remove('active');
-          }
-        });
-      }
-
-      if ('IntersectionObserver' in window && sections.length && desktopLinks.length) {
-        setActiveLink(sections[0].id);
-
-        var observer = new IntersectionObserver(
-          function (entries) {
-            entries.forEach(function (entry) {
-              if (entry.isIntersecting) {
-                setActiveLink(entry.target.id);
-              }
-            });
-          },
-          {
-            rootMargin: '-18% 0px -68% 0px',
-            threshold: 0
-          }
-        );
-
-        sections.forEach(function (sec) {
-          observer.observe(sec);
-        });
-      }
-    })();
-  </script>
-</body>
-</html>
+  <footer class="border-t border-[#e5e7eb] bg-white mt-auto">
+    <div class="w-full max-w-[1060px] mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-6 pb-6 border-b border-[#e5e7eb]">
+        <!-- Brand & Contact -->
+        <div class="space-y-1">
+          <p class="font-semibold text-[#0f172a] text-sm">Faiz, Digital Strategist</p>
+          <p class="text-sm text-[#64748b] flex flex-wrap items-center gap-x-2 gap-y-1">
+            <span>@heyiamfaiz</span>
+            <span aria-hidden="true">&middot;</span>
+            <a href="mailto:contact@heyiamfaiz.com" class="text-[#33
